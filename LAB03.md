@@ -21,125 +21,6 @@ Jak psát webové stránky pomocí HTML5
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
 
-## Struktura webu
-- stromová struktura
-
-![img](https://www.exordo.com/blog/wp-content/uploads/2015/03/Structure.png)
-
-- https://eso.vse.cz/~xname/
-- https://eso.vse.cz/~xname/submission/
-- https://eso.vse.cz/~xname/registration/
-- https://eso.vse.cz/~xname/programme/speakers/
-- https://eso.vse.cz/~xname/programme/schedule/
-- https://eso.vse.cz/~xname/about/why-attend/
-- https://eso.vse.cz/~xname/about/committee/
-- https://eso.vse.cz/~xname/about/past-events/
-- https://eso.vse.cz/~xname/about/sponsors/
-- ...
-
-## Typy stránek podle obsahu
-- každý web by měl mít domovskou stránku, který leží v kořenu webu
-- v případě firemního webu např.:
-  - o nás
-  - produkty/služby
-  - kontakty
-  - kariéra
-  - ochrana osobních údajů
-  - obchodní podmínky
-  - sponzoři
-
-## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
-- Relativní cesty vs. absolutní cesty
-- v obou případech jde o stromovou strukturu 
-- je potřeba dbát na kontext, tj. to že vám funguje lokálně neznamená, že bude fungovat i na serveru
-- proto je nejbezpečnější používat relativní odkazy - tím zajistíme funkčnost webu na jakémkoliv serveru
-- tvorba cest k souborům a složkám
-  - `.` znamená aktuální adresář
-  - `..` znamená adresář nad aktuálním adresářem
-  - např. `'./events/upcoming'`, `'../../about/'`, `'./img/pikachu.jpg'`
-- nechť máme následující strukturu složek, napište následující odkazy **bez použití kořenové složky**
-  - odkaz ze stránky `contact` na stránku `events`
-  - odkaz ze stránky `team` na stránku `past events`
-  - odkaz ze stránky `news` na stránku `2020`
-  - odkaz ze stránky `news` na stránku `2020/09`
-  - odkaz ze stránky `upcoming` na stránku `about`
-  - odkaz ze stránky `leadership` na stránku `team`
-  - odkaz ze stránky `board` na stránku `upcoming`
-  - odkaz ze stránky `about` na soubor `styles.css`
-  - odkaz ze stránky `about` na soubor `pikachu.jpg`
-  - odkaz ze stránky `past-events` na soubor `styles.css`
-  - odkaz ze stránky `past-events` na soubor `bulbasaur.jpg`
-  - odkaz ze stránky `leadership` na soubor `styles.css`
-  - odkaz ze stránky `leadership` na soubor `squirtle.jpg`
-  - odkaz ze stránky `board` na soubor `styles.css`
-  - odkaz ze stránky `board` na soubor `charmander.jpg`
-- jaká je výhoda a nevýhoda relativních cest?
-- jaká je výhoda a nevýhoda absolutních cest?
-- kde se aktuálně nacházím, pokud je následující cesta validní?
-  - `'./events/upcoming'`
-  - `'../../about/'`
-  - `'./img/pikachu.jpg'`
-  - `'../2020/01.jpg'`
-  - `'/about/team/leadership/'`
-```
-cv03
-│   index.html
-├───about
-│   │   index.html
-│   └───team
-│       │   index.html
-│       └───leadership
-│           │   index.html
-│           └───board
-│                   index.html
-├───assets
-│   ├───css
-│   │       styles.css
-│   ├───img
-│   │       pikachu.jpg
-│   │       squirtle.jpg
-│   │       charmander.jpg
-│   │       bulbasaur.jpg
-│   └───js
-│           scripts.js
-├───contact
-│       index.html
-├───events
-│   │   index.html
-│   ├───past
-│   │       index.html
-│   └───upcoming
-│           index.html
-├───news
-│   │   index.html
-│   └───2020
-│       │   index.html
-│       ├───01
-│       │       index.html
-│       ├───02
-│       │       index.html
-│       ├───03
-│       │       index.html
-│       ├───04
-│       │       index.html
-│       ├───05
-│       │       index.html
-│       ├───06
-│       │       index.html
-│       ├───07
-│       │       index.html
-│       ├───08
-│       │       index.html
-│       └───09
-│               index.html
-└───team
-        index.html
-```
-
-## Struktura webu
-![image](https://user-images.githubusercontent.com/20724910/66257347-3747ac00-e798-11e9-9860-736390a8f4de.png)
-
-
 ## Další HTML5 tagy
 - https://github.com/4iz268/cviceni/tree/master/02-html-pokracovani/
 
@@ -216,6 +97,17 @@ cv03
 <!-- přihodíme i tělo zprávy -->
 <a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>
 ```
+
+## Typy stránek podle obsahu
+- každý web by měl mít domovskou stránku, který leží v kořenu webu
+- typy stránek v případě firemního webu jsou např.:
+  - o nás
+  - produkty/služby
+  - kontakty
+  - kariéra
+  - ochrana osobních údajů
+  - obchodní podmínky
+  - sponzoři
 
 ## Domácí úkol
 - Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VSCode Pluginu a validátoru 

@@ -142,7 +142,7 @@ opening tag     |
 </html>
 ```
 
-## HTML struktura je stromová
+## Struktura HTML dokumentu je stromová
 ![image](https://user-images.githubusercontent.com/20724910/94988485-cb944c80-056d-11eb-82fc-56d87ffb2d2d.png)
 ```html
 <html>
@@ -159,7 +159,7 @@ opening tag     |
 </html>
 ```
 
-## Blokový vs inline tag - defaultní chování
+## Blokový vs inline tag (defaultní zobrazení)
 - Blokový tag zabírá celou šířku stránky nebo řádku
 - začíná na novém řádku, např.
 ```html
@@ -197,6 +197,22 @@ opening tag     |
 - HTML validator - https://validator.w3.org/
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
+## Příklad struktury webu
+- stromová struktura
+
+![img](https://www.exordo.com/blog/wp-content/uploads/2015/03/Structure.png)
+
+- https://eso.vse.cz/~xname/
+- https://eso.vse.cz/~xname/submission/
+- https://eso.vse.cz/~xname/registration/
+- https://eso.vse.cz/~xname/programme/speakers/
+- https://eso.vse.cz/~xname/programme/schedule/
+- https://eso.vse.cz/~xname/about/why-attend/
+- https://eso.vse.cz/~xname/about/committee/
+- https://eso.vse.cz/~xname/about/past-events/
+- https://eso.vse.cz/~xname/about/sponsors/
+- ...
+
 ## Odkazy a přesměrování
 - použití tagu `<a>` (anchor - kotva) a atributu `href` a `target`
 - pomocí tohoto tagu vytváříme navigaci pro náš web nebo odkazy na jiný web
@@ -218,37 +234,135 @@ opening tag     |
 
 ## Absolutní odkazy vs relativní odkazy
 - absolutní odkazy obsahuje celou adresu protokol + doména + cesta
-- relativní odkazy obsahuje pouze cestu v rámci webu
+- relativní odkazy obsahuje cestu k jiné stránce v rámci webu
+- je potřeba dbát na kontext, tj. to že vám funguje lokálně neznamená, že bude fungovat i na serveru
+- proto je nejbezpečnější používat relativní odkazy - tím zajistíme funkčnost webu v případě migrace na jiný server
 
-## Navigace
+## Souborový systém
+```
+cvXX
+│   index.html
+├───about
+│   │   index.html
+│   └───team
+│       │   index.html
+│       └───leadership
+│           │   index.html
+│           └───board
+│                   index.html
+├───assets
+│   ├───css
+│   │       styles.css
+│   ├───img
+│   │       pikachu.jpg
+│   │       squirtle.jpg
+│   │       charmander.jpg
+│   │       bulbasaur.jpg
+│   └───js
+│           scripts.js
+├───contact
+│       index.html
+├───events
+│   │   index.html
+│   ├───past
+│   │       index.html
+│   └───upcoming
+│           index.html
+├───news
+│   │   index.html
+│   └───2020
+│       │   index.html
+│       ├───01
+│       │       index.html
+│       ├───02
+│       │       index.html
+│       ├───03
+│       │       index.html
+│       ├───04
+│       │       index.html
+│       ├───05
+│       │       index.html
+│       ├───06
+│       │       index.html
+│       ├───07
+│       │       index.html
+│       ├───08
+│       │       index.html
+│       └───09
+│               index.html
+└───team
+        index.html
+```
+
+![image](https://user-images.githubusercontent.com/20724910/66257347-3747ac00-e798-11e9-9860-736390a8f4de.png)
+
+## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
+- tvorba cest k souborům a složkám
+  - `.` znamená aktuální adresář
+  - `..` znamená adresář nad aktuálním adresářem
+  - např. `'./events/upcoming'`, `'../../about/'`, `'./img/pikachu.jpg'`
+- nechť máme následující strukturu složek, vytvořte následující relativní odkazy **bez použití kořenové složky**
+  - odkaz ze stránky `contact` na stránku `events`
+  - odkaz ze stránky `team` na stránku `past events`
+  - odkaz ze stránky `news` na stránku `2020`
+  - odkaz ze stránky `news` na stránku `2020/09`
+  - odkaz ze stránky `upcoming` na stránku `about`
+  - odkaz ze stránky `leadership` na stránku `team`
+  - odkaz ze stránky `board` na stránku `upcoming`
+  - odkaz ze stránky `about` na soubor `styles.css`
+  - odkaz ze stránky `about` na soubor `pikachu.jpg`
+  - odkaz ze stránky `past-events` na soubor `styles.css`
+  - odkaz ze stránky `past-events` na soubor `bulbasaur.jpg`
+  - odkaz ze stránky `leadership` na soubor `styles.css`
+  - odkaz ze stránky `leadership` na soubor `squirtle.jpg`
+  - odkaz ze stránky `board` na soubor `styles.css`
+  - odkaz ze stránky `board` na soubor `charmander.jpg`
+- kde se aktuálně nacházím, pokud je následující cesta validní?
+  - `'./events/upcoming'`
+  - `'../../about/'`
+  - `'./img/pikachu.jpg'`
+  - `'../2020/01.jpg'`
+  - `'/about/team/leadership/'`
+
+## Navigace webu
+- Jedná se o seznam navigačních odkazů, který je umístěn v záhlaví každé stránky
 - Použijeme sémantický tag `<nav>`
 ```html
 <nav>
-  <a href=""></a>
+  <a href="/">Homepage</a>
+  <a href="/about">About</a>
+  <a href="/contact">Contact</a>
+  <a href="/articles">Articles</a>
+  <a href="/articles/web-development">Web Development</a>
+  <a href="/articles/web-technologies">Web Technologies</a>
 </nav>
 ```
+- Relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nacháyí
 
 ## Domácí úkol
-- Termín odevzdání **Příští Čt 23:59:59**
-- nahrát stránky na server eso.vse.cz tak, aby byly dostupné pod odkazy
+1. Vytvořte HTML5 testovací stránku **/test**
+  - stránka, kde jsou použity různé tagy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
+  - jako plnící text lze použít lorem ipsum
+1. Vytvořte stránku obsahující několik článků blogu **/blog**
+  - používejte sémantické tagy pro k tomu určené obsahy
+  - jako plnící text lze použít lorem ipsum
+1. Vytvořte stránku životopisu nějaké známé osobnosti **/resume**
+  - můžete hledat informace na internetu
+1. Vytvořte domovskou stránku **/**
+  - zde bude navigace s odkazy na všechny 4 vytvořené stránky 
+  - tuto stejnou navigaci vložte i do ostatních stránek
+  - vyzkoušejte navigaci proklikem na všech stránkách
+
+### Termín odevzdání
+- **Příští Čt 23:59:59**
+
+### Způsob odevzdání
+- používejte pouze plain HTML5, bez stylu CSS, bez JS
+- nezapomeňte zvalidovat stránky pomocí validátoru - odevzdané stránky nesmějí obsahovat chyby
+- nahrát stránky na server eso.vse.cz tak, aby byly dostupné pod odkazy, viz [návod](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki#server-esovsecz)
   - https://eso.vse.cz/~xname/cv01/
   - https://eso.vse.cz/~xname/cv01/test/
   - https://eso.vse.cz/~xname/cv01/blog/
   - https://eso.vse.cz/~xname/cv01/resume/
 - vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/2
-- používejte pouze HTML5, bez CSS, bez JS!
 
-### Napište HTML5 testovací stránku **/test/index.html**
-- stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
-- jako plnící text lze použít lorem ipsum
-
-### Napište stránku obsahující články blogu v souboru **/blog/index.html**
-- používejte sémantické tagy pro k tomu určené obsahy
-- jako plnící text lze použít lorem ipsum
-
-### Napište životopis nějaké známé osobnosti v souboru **/resume/index.html**
-
-### Vytvořte domovskou stránku v souboru **index.html** včetně navigačních odkazů
-- zde bude navigace s odkazy na všechny 4 vytvořené stránky 
-- tuto stejnou navigaci vložte i do ostatních stránek
-- vyzkoušejte navigaci proklikem
