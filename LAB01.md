@@ -336,7 +336,7 @@ cvXX/
 </nav>
 ```
 ```html
-<!-- Navigation on page articles/ -->
+<!-- Navigation on page /articles/ -->
 <nav>
   <a href="../">Homepage</a>
   <a href="../about/">About</a>
@@ -357,7 +357,7 @@ cvXX/
   <a href="../web-technologies/">Web Technologies</a>
 </nav>
 ```
-- Relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
+- Je patrné, že relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
 
 ## Domácí úkol
 - Vytvořte HTML5 testovací stránku `/test`
