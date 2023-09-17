@@ -1,4 +1,4 @@
-# Tvorba webových stránek v HTML5 + CSS
+# Tvorba webových stránek
 
 ## Obsah
 - debugování CSS stylů

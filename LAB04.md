@@ -1,4 +1,4 @@
-# Základy tvorby webových stránek v HTML5 + CSS
+# Základy tvorby webových stránek
 
 ## Obsah
 - GitHub usernames

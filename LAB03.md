@@ -1,4 +1,4 @@
-# Základy tvorby webových stránek v HTML5 - část 2
+# Základy tvorby webových stránek
 Jak psát webové stránky pomocí HTML5
 
 ## Obsah
@@ -80,7 +80,6 @@ Jak psát webové stránky pomocí HTML5
 
 ## Automatické formátování zdrojáku HTML ve VSCode
 - `Alt + Shift + F` nebo pravý klik + vybrat `Format Document`
-- Pro formátování CSS je potřeba si nainstalovat plugin `CSS formatter v1.0.1`
 
 ## Automatická kontrola chyb při psaní HTML on-the-fly
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
@@ -173,12 +172,28 @@ cv03
 └───team
         index.html
 ```
+
 ## Struktura webu
 ![image](https://user-images.githubusercontent.com/20724910/66257347-3747ac00-e798-11e9-9860-736390a8f4de.png)
 
 
 ## Další HTML5 tagy
 - https://github.com/4iz268/cviceni/tree/master/02-html-pokracovani/
+
+## Metadata
+- data o datech, data popisující o čem je stránka
+- nebudou nijak zobrazeny na stránce
+- typy metadat: autor, klíčová slova, popis, verze
+- do tagu `<head>` napíšeme tag `<meta>` 
+- atributy: 
+  - `name` - "description", "keywords"
+  - `content` - hodnota 
+
+```html
+<meta name="keywords" content="school, web development, programming">
+<meta name="author" content="Nguyen Viet Bach">
+<meta name="description" content="This page is about something awesome!">
+```
 
 ## Validace stránek a oprava chyb
 - HTML validator - https://validator.w3.org/

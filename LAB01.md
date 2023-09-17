@@ -1,88 +1,275 @@
-# 4IZ268-2023-2024-ZS Organizační info
+# Základy tvorby webových stránek
+Jak psát webové stránky pomocí HTML5
 
 ## Obsah
-- Organizační věci - konzultace, docházka, materiály
-- Požadavky předmětu
-- Rozchození vývojových nástrojů
-- Školní server eso.vse.cz
+- https://github.com/4iz268/cviceni/tree/master/01-html-uvod/
+- Úvod do HTML
+- Editor + Prohlížeč + Konzole
+- DOCTYPE
+- Tagy vs elementy vs text
+- Párový vs nepárový tag
+- Atribut
+- Vnoření elementů
+- HTML5 tagy
+- Blokový vs inline tag
+- Sémantické tagy
+- Sémantická struktura stránky
+- Základní struktura HTML5
+- Odkazy & přesměrování
+- Struktura webu
+- Typy stránek podle obsahu
 
-## Organizační věci
-- Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky
-- Konzultační hodiny viz https://insis.vse.cz/auth/lide/clovek.pl?id=115569, v případě osobní schůzky napište e-mail předem.
-- Hlavní stránka předmětu viz https://4iz268.github.io
-- Samostudium podle https://github.com/4iz268/cviceni/ + materiály ze cvičení v tomto repozitáři (wiki, zápisky ze cvičení, zadání DÚ)
-- Ukázkové kódy z hodiny najdete v záložce Code > `/www/nguv03/`
+## Úvod do HTML
+- HyperText Markup Language
+- značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
+- obsah stránky anotujeme pomocí HTML značek (HTML tagů), tím mu dáváme význam a vytváříme jeho strukturu.
 
-## Požadavky předmětu viz http://4iz268.github.io
-- Hodnocení: max. 100 bodů, min. 60 bodů, standardní bodová škála
-  - a. 10b - domácí úkoly, aktivita na cvičeních
-  - b. 25b - projekt 1 - statický web HTML + CSS
-  - c. 25b - projekt 2 - aplikace HTML + CSS + JS
-  - d. 40b - závěrečný test
-- Z každé hlavní části b, c, d je potřeba získat alespoň polovinu bodů, tj. min. 13b, 13b a 20b
-- Projekt 1 - HTML + CSS - Statické stránky
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP1
-- Projekt 2 - HTML + CSS + JS - Aplikace
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP2 
+## Editor + Prohlížeč + Konzole
+- otevřete si editor a prohlížeč vedle sebe, abyste viděli náhled vaší stránky
 
-## Úkoly a semestrálky
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Postup-odevdani-SP-pres-Git
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Postup-odevdani-SP-na-GitHubu
+## První HTML soubor
+- v editoru si vytvořte prázdný adresář a pojmenujte jej vaším `xname` a v něm si vytvořte složku `cv01`
+- ve složce `cv01` si vytvořte soubor `index.html` (HTML soubor má příponu `.html`, zobrazení přípony souboru ve Windows si nastavte v nastavení složek)
+- `index.html` je naše domovská stránka
+- tento soubor otevřete v prohlížeči
+
+## Jak na hezčí odkazy (clean URL, tj. bez přípony .html)
+- Vytvoříme složku (s požadovaným názvem stránky - bez diakritiky) a do ní dáme soubor `index.html` - toto platí pro všechny stránky
+- odkaz na tuto stránku bude ceska k této složce
+
+## DOCTYPE
+- deklarace typu dokumentu a říká, jaký [Document Type Declaration/Definition - DTD](https://www.w3schools.com/html/html_basic.asp) se má používat v dané stránce
+- DTD obsahuje popis syntaxe a výčet validních tagů
+- říká user-agentovi (prohlížeč, roboti, ...), jak si stránku má interpretovat
+- HTML5, HTML 4.01 Strict, XHTML 1.0 Strict - **dnes už pouze HTML5**
+- https://www.w3schools.com/tags/tag_doctype.asp
+
+## Tagy vs elementy vs text
+- element je každý jednotlivý blok na stránce, webová stránka se skládá z elementů
+- elementy se vytvářejí pomocí tagů
+- elementy mohou obsahovat text
+- elementy mohou obsahovat vnořené elementy - pokud jde o párový tag
+
+## Párový vs nepárový tag
+- párový tag má vždy dvě části (vyskytují se ve dvojicích): začínající (opening) tag a ukončovací (closing) tag
+```html
+<tag>        </tag>
+  ^             ^
+  |             |
+opening tag     |
+              closing tag
+```
+- nepárový tag má pouze první část - do nich nelze vnořit další tagy nebo text
+```html
+<tag>
+```
+
+## Komentáře
+- prohlížeče je ignorují a nijak neinterpretují
+```html
+<!-- toto je komentář -->
+```
+
+## Atribut
+- do tagu lze psát další informace, které se nezobrazí v prohlížeči
+- skládá se z názvu atributu a jeho hodnoty (klíč - hodnota)
+- každý tag má nějaké povolené atributy, které se nějakým způsobem interpretují v prohlížeči
+- https://www.w3schools.com/html/html_attributes.asp
+- https://www.w3schools.com/tags/ref_attributes.asp
+```html
+<tag atribut="hodnota"></tag>
+```
+
+## Vnoření elementů
+- pro každou hlubší úroveň přidáme indentaci v počtu 2 mezer nebo 4 mezer 
+- dodržet stejnou velikost indentace všude v dokumentu a pokud možno i v rámci celého vašeho webu!
+```html
+<tag1>
+  <tag2></tag2>
+  <tag3>
+    <tag4>
+      <tag5>
+    </tag4>
+  </tag3>
+</tag1>
+```
+
+## HTML5 tagy
+- viz https://www.w3schools.com/tags/
+- často používané tagy:
+```html
+<html>       -- kořenový tag 
+<head>       -- hlavička 
+<body>       -- tělo 
+<p>          -- paragraf 
+<a>          -- odkaz
+<div>        -- generický kontejner 
+<strong>     -- zvýraznění 
+<em>         -- zvýraznění 
+<h1>         -- nadpis úrovně 1 
+<h2>         -- nadpis úrovně 2 
+<img>        -- obrázek 
+<span>       -- kus textu 
+<header>     -- záhlaví 
+<footer>     -- zápatí 
+<article>    -- článek
+<ul>         -- neuspořádaný seznam
+<ol>         -- uspořádaný seznam
+<li>         -- položka v seznamu
+<table>      -- tabulka
+<thead>      -- hlavička tabulky
+<th>         -- řádek v hlavičce tabulky
+<tbody>      -- tělo tabulky
+<tr>         -- řádek v tabulce
+<td>         -- buňka v tabulce
+<br>         -- prázdný řádek
+<hr>         -- horizontální čára
+<blockquote> -- blok citace
+<cite>       -- inline citace
+<abbr>       -- vysvětlivka
+<form>       -- formulář
+<input>      -- textové pole
+<label>      -- název
+<button>     -- tlačítko
+<select>     -- výběr
+<option>     -- možnost ve výběru
+
+...
+```
+
+## Základní struktura HTML5
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Page Title</title>
+  </head>
+  <body>
+    Page Content
+  </body>
+</html>
+```
+
+## HTML struktura je stromová
+![image](https://user-images.githubusercontent.com/20724910/94988485-cb944c80-056d-11eb-82fc-56d87ffb2d2d.png)
+```html
+<html>
+  <head>
+    <title>Hello world</title>
+    <link>
+  </head>
+  <body>
+    <p></p>
+    <div>
+      <p>lorem ipsum</p>
+    </div>
+  </body>
+</html>
+```
+
+## Blokový vs inline tag - defaultní chování
+- Blokový tag zabírá celou šířku stránky nebo řádku
+- začíná na novém řádku, např.
+```html
+<h1>, <h2>, <div>, <p>
+```
+- Inline tag zabírá jen potřebnou šířku, používá se pro značkování obsahu v rámci řádku
+- pokračuje na stejném řádku
+```html
+<strong>, <em>, <a>, <img>, <button>
+```
+- Ověřte si v konzoli (Chrome) F12
+
+![image](https://user-images.githubusercontent.com/20724910/95195233-8e7ec300-07d6-11eb-9219-e3d1a839c7a8.png)
 
 
+## Zobrazení zdrojového kódu stránky v prohlížeči
+- (Chrome) F12, záložka Source
 
-## Nástroje pro vývoj
-- Webové prohlížeče
-![image](https://user-images.githubusercontent.com/20724910/191129301-90f32a3d-9801-4616-9899-88cc1e6c4a30.png)
+## Zobrazení objektového modelu stránky v prohlížeči
+- (Chrome) F12, záložka Elements
 
-- Textový editor, IDE
-  - **VS Code**
-  - Sublime 3
-  - Atom
-  - IntelliJ IDEA
-  - Notepad++
+## Sémantické tagy
+- názvy těchto tagů nesou význam a tím dává obsahu význam
+- https://www.w3schools.com/html/html5_semantic_elements.asp
+```html
+<header>, <section>, <nav>, <article>, <footer>, atd...
+```
 
+## Sémantická struktura stránky
+- použití sémantických tagů
 
+![img](https://www.w3schools.com/html/img_sem_elements.gif)
 
+![img](https://s3.amazonaws.com/viking_education/web_development/web_app_eng/html5_sectioning_high_level.jpg)
 
+## Odkazy a přesměrování
+- použití tagu `<a>` (anchor - kotva) a atributu `href` a `target`
+- pomocí tohoto tagu vytváříme navigaci pro náš web nebo odkazy na jiný web
+```html
+<a href="https://www.google.com">Odkaz na google.com</a>
+<a href="https://www.google.com" target="_blank">Odkaz na google.com - otevřít v novém okně</a>
+<a href="//www.google.com" target="_blank">Odkaz na google.com bez specifikace protokolu</a>
 
-## Server eso.vse.cz
-- Putty/WinSCP/FileZilla
-- Musíte být připojeni na školní síť nebo na VPN (návod na [vpn.vse.cz](https://vpn.vse.cz))
-- Protocol:	SFTP
-- Hostname:	eso.vse.cz
-- Port: 22
-- Username: xname do InSIS
-- Password: heslo do InSIS
-- kdo nemá účet, napište email správci serveru
+<a href="/~xname/">Odkaz domovskou stránku</a>
+<a href="/~xname/">Odkaz domovskou stránku</a>
+<a href="/~xname/contact/">Odkaz stránku contact v domovském adresáři</a>
+<a href="/~xname/products/">Odkaz stránku products v domovském adresáři</a>
+<a href="/~xname/posts/2020-09-27/">Odkaz stránku 2020-09-27 v adresáři post, který je pod domovským adresářem</a>
+<a href="2020-09-26">Odkaz stránku 2020-09-26 ve stejném adresáři, ve kterém se nachází současná stránka</a>
+<a href="./2020-09-26">Odkaz stránku 2020-09-26 ve stejném adresáři, ve kterém se nachází současná stránka</a>
+<a href="../2020-09-26">Odkaz stránku 2020-09-26 v nadřazeném adresáři</a>
+<a href="../../2020-09-26">Odkaz stránku 2020-09-26 v adresáři, který se nachází o dva stupně vejš</a>
+```
 
-## Jak nahrát stránky na server eso.vse.cz
-- Po příhlášení na server uvidíte složku **public_html** - jedná se o symlink na složku `/home/httpd/html/users/xname/`
-- Pokud ji nevidíte, klikněte na ukonu "domeček", která Vás vrátí na Váš domovský adresář na serveru `/home/xname/`, tady byste ji měli najít
+## Struktura webu
+- stromová struktura
 
-![image](https://user-images.githubusercontent.com/20724910/193059355-ab4f3a22-9664-4aaa-80bb-f1ae67860603.png)
+![img](https://www.exordo.com/blog/wp-content/uploads/2015/03/Structure.png)
 
-- Do této složky `public_html` (resp. `/home/httpd/html/users/xname/`) budete nahrávat své stránky přetahováním souborů
-- Internetový odkaz na nahrané stránky bude odpovídat systémové cestě, na které jste nahráli své soubory.
-- Např.
-  - `/home/httpd/html/users/xname/cv02/index.html` = http://eso.vse.cz/~xname/cv02/
-  - `/home/httpd/html/users/xname/cv03/index.html` = http://eso.vse.cz/~xname/cv03/
-  - `/home/httpd/html/users/xname/cv04/page/index.html` = http://eso.vse.cz/~xname/cv04/page/
-  - `/home/httpd/html/users/xname/cv05/programme/data/index.html` = http://eso.vse.cz/~xname/cv04/programme/data/
+- https://eso.vse.cz/~xname/
+- https://eso.vse.cz/~xname/submission/
+- https://eso.vse.cz/~xname/registration/
+- https://eso.vse.cz/~xname/programme/speakers/
+- https://eso.vse.cz/~xname/programme/schedule/
+- https://eso.vse.cz/~xname/about/why-attend/
+- https://eso.vse.cz/~xname/about/committee/
+- https://eso.vse.cz/~xname/about/past-events/
+- https://eso.vse.cz/~xname/about/sponsors/
+- ...
 
+## Typy stránek podle obsahu
+- každý web by měl mít domovskou stránku, který leží v kořenu webu
+- v případě firemního webu např.:
+  - o nás
+  - produkty/služby
+  - kontakty
+  - kariéra
+  - ochrana osobních údajů
+  - obchodní podmínky
+  - sponzoři
 
+## Domácí úkol
+- Termín odevzdání **Příští Čt 23:59:59** 
+- nahrát stránky na server eso.vse.cz tak, aby byly dostupné pod odkazy
+  - https://eso.vse.cz/~xname/cv02/
+  - https://eso.vse.cz/~xname/cv02/cheatsheet/
+  - https://eso.vse.cz/~xname/cv02/blog/
+  - https://eso.vse.cz/~xname/cv02/resume/
+- vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/2
+- používejte pouze HTML5, bez CSS, bez JS!
 
-## Otázky a odpovědi na GitHub Issues
-- https://github.com/nvbach91/4IZ268-2018-2019-ZS/issues + closed
-- https://github.com/nvbach91/4IZ268-2019-2020-ZS/issues + closed
-- https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues + closed
-- https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues + closed
-- https://github.com/nvbach91/4IZ268-2022-2023-ZS/issues + closed
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues
-- Slouží jako fórum/FAQ s informacemi ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání, případně si zakládejte nový Issue (vlákno).
-- Pravidla:
-  - Jasně naformulovat otázky.
-  - Snažte se otázky formulovat konkrétně s příkladem, místo v kódu... Nedávejte tam celou semestrálku.
-  - Lze použít např. https://jsfiddle.net/ nebo https://codepen.io/ pro sdílení kódu, nebo naformátovat přímo v textu Issue (zabalit kód do 3x zpětných apostrofů).
-  - V případě, že jste s odpovědí spokojeni, Issue uzavřete.
+### Napište HTML5 "tahák" v souboru **/cheatsheet/index.html**
+- stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
+- jako plnící text lze použít lorem ipsum
+
+### Napište stránku obsahující články blogu v souboru **/blog/index.html**
+- používejte sémantické tagy pro k tomu určené obsahy
+- jako plnící text lze použít lorem ipsum
+
+### Napište životopis nějaké známé osobnosti v souboru **/resume/index.html**
+
+### Vytvořte domovskou stránku v souboru **index.html** včetně navigačních odkazů
+- zde bude navigace s odkazy na všechny 4 vytvořené stránky 
+- tuto stejnou navigaci vložte i do ostatních stránek
+- vyzkoušejte navigaci proklikem
