@@ -322,7 +322,7 @@ cvXX/
   - `/about/team/leadership/`
 
 ## Navigace webu
-- Jedná se o seznam navigačních odkazů, který je umístěn v záhlaví každé stránky
+- Jedná se o seznam navigačních odkazů, který je umístěn v záhlaví nebo menu každé stránky
 - Použijeme sémantický tag `<nav>`
 ```html
 <!-- Navigation on page / -->
@@ -335,6 +335,7 @@ cvXX/
   <a href="./articles/web-technologies/">Web Technologies</a>
 </nav>
 ```
+```html
 <!-- Navigation on page articles/ -->
 <nav>
   <a href="../">Homepage</a>
