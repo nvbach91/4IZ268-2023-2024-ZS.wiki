@@ -337,15 +337,15 @@ cvXX/
 - Relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
 
 ## Domácí úkol
-- Vytvořte HTML5 testovací stránku **/test**
+- Vytvořte HTML5 testovací stránku `/test`
   - stránka, kde jsou použity různé tagy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
   - jako plnící text lze použít lorem ipsum
-- Vytvořte stránku obsahující několik článků blogu **/blog**
+- Vytvořte stránku obsahující několik článků blogu `/blog`
   - používejte sémantické tagy pro k tomu určené obsahy
   - jako plnící text lze použít lorem ipsum
-- Vytvořte stránku životopisu nějaké známé osobnosti **/resume**
+- Vytvořte stránku životopisu nějaké známé osobnosti `/resume`
   - můžete hledat informace na internetu
-- Vytvořte domovskou stránku **/**
+- Vytvořte domovskou stránku `/`
   - zde bude navigace s odkazy na všechny 4 vytvořené stránky 
   - tuto stejnou navigaci vložte i do ostatních stránek
   - vyzkoušejte navigaci proklikem na všech stránkách
