@@ -1,29 +1,24 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Debugování CSS stylů
-- v konzoli si zapněte záložku Elements
-- zde si můžete vybírat libovolné elementy a vedle vpravo uvidíte CSS styly
-- lze libovolně měnit a mazat CSS pravidla
-- uvidíte i místo v kódu, odkud pochází dané pravidlo
-- je zde krásně vidět kaskáda stylů
+## Práce s více stránkami
+- Vytvořte domovskou stránku `index.html` s záhlavím a zápatím a nastylujte je
+- Tuto stránku zkopírujte 2x a pojmenujte je `about.html` a `contact.html`
+- Všechny 3 stránky otevřete v prohlížeči pomocí Live Server
+- Změňte styl CSS pro zápatí a záhlaví a sledujte změnu na všech stránkách
+- Nyní přidávejte obsah do jednotlivých stránek a nastylujte je zvlášť pomocí nových CSS pravidel
 
-## priorita stylu
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity
-- https://specifishity.com/
-- podle speficičnosti, která se vykalkuluje podle
-- tag + pseudo-class < class < attribute < id < inline < !important
-- nikdy nepoužívat inline
-- nikdy nepoužívat !important
+## Kaskádovost a priorita CSS stylů
+- styly se přepisují u shodných vlastností - viz **Developer Tools**
+- `inline` > `internal` > `external` > `browser-default`
+- podle pořadí zápisu
+- podle specificity
 
-## kombinace CSS pravidel
-- do atributu class můžeme psát více názvů tříd
-- vlastnosti těchto tříd se sloučí dohromady
-- shodné vlastnosti se přepíšou postupně a platí pouze ta s nejvyšší prioritou
+## CSS vnitřní okraj, ohraničení a vnější okraj
+![image](https://user-images.githubusercontent.com/20724910/66583489-ba477880-eb83-11e9-93bf-fb84d7030dcd.png)
 
-## CSS display, position, z-index
-![img](https://user-images.githubusercontent.com/20724910/66612957-0a462f80-ebc4-11e9-9632-a985df5f5070.png)
-![img](http://www.vanseodesign.com/blog/wp-content/uploads/2009/11/z-index.png)
+## CSS Box model
+![image](https://user-images.githubusercontent.com/20724910/66583708-1f02d300-eb84-11e9-923d-fc31667ab564.png)
 
 ## CSS flexbox layout
 - Tutoriál https://css-tricks.com/snippets/css/a-guide-to-flexbox/
