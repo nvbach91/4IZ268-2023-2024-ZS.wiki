@@ -21,6 +21,33 @@ Jak psát webové stránky pomocí HTML5
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
 
+## Struktura webu
+- stromová struktura
+
+![img](https://www.exordo.com/blog/wp-content/uploads/2015/03/Structure.png)
+
+- https://eso.vse.cz/~xname/
+- https://eso.vse.cz/~xname/submission/
+- https://eso.vse.cz/~xname/registration/
+- https://eso.vse.cz/~xname/programme/speakers/
+- https://eso.vse.cz/~xname/programme/schedule/
+- https://eso.vse.cz/~xname/about/why-attend/
+- https://eso.vse.cz/~xname/about/committee/
+- https://eso.vse.cz/~xname/about/past-events/
+- https://eso.vse.cz/~xname/about/sponsors/
+- ...
+
+## Typy stránek podle obsahu
+- každý web by měl mít domovskou stránku, který leží v kořenu webu
+- v případě firemního webu např.:
+  - o nás
+  - produkty/služby
+  - kontakty
+  - kariéra
+  - ochrana osobních údajů
+  - obchodní podmínky
+  - sponzoři
+
 ## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
 - Relativní cesty vs. absolutní cesty
 - v obou případech jde o stromovou strukturu 
@@ -130,9 +157,6 @@ cv03
 <meta name="author" content="Nguyen Viet Bach">
 <meta name="description" content="This page is about something awesome!">
 ```
-
-## Validace stránek a oprava chyb
-- HTML validator - https://validator.w3.org/
 
 ## Obrázky a jejich optimalizace
 - zmenšování rozměru - např. je nesmyslné používat obrázek 4000x5000 px na obrazovce 1366x786 px

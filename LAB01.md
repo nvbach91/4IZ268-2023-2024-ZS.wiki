@@ -17,11 +17,11 @@ Jak psát webové stránky pomocí HTML5
 
 ## Doporučená struktura složek na cvičeních i na serveru eso
 ```
-\-- xname      # <-- kořenová složka - tuto složku otevřít ve VSCode
-    \-- cv01   # první týden
-    |-- cv02   # druhý týden
-    |-- cv03   # třetí týden
-    |-- cv04   # čtvrtý týden
+\-- xname
+    \-- cv01   # LAB01
+    |-- cv02   # LAB02
+    |-- cv03   # LAB03
+    |-- cv04   # LAB04
     ...
 ```
 
@@ -37,7 +37,7 @@ Jak psát webové stránky pomocí HTML5
 - https://www.w3schools.com/tags/tag_doctype.asp
 
 ## Tagy vs elementy vs text
-- element je každý jednotlivý blok na stránce, webová stránka se skládá z elementů
+- element je každý jednotlivý prvek na stránce, webová stránka se skládá z elementů
 - elementy se vytvářejí pomocí tagů
 - elementy mohou obsahovat text
 - elementy mohou obsahovat vnořené elementy - pokud jde o párový tag
@@ -187,13 +187,15 @@ opening tag     |
 ```html
 <header>, <section>, <nav>, <article>, <footer>, atd...
 ```
+![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/719ef22c-6486-48bd-9170-90ccada1888e)
 
 ## Sémantická struktura stránky
 - použití sémantických tagů
+![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/5d43ef7c-527f-4051-9dee-0d0ac1d2042a)
 
-![img](https://www.w3schools.com/html/img_sem_elements.gif)
-
-![img](https://s3.amazonaws.com/viking_education/web_development/web_app_eng/html5_sectioning_high_level.jpg)
+## Validace stránek a oprava chyb
+- HTML validator - https://validator.w3.org/
+- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
 ## Odkazy a přesměrování
 - použití tagu `<a>` (anchor - kotva) a atributu `href` a `target`
@@ -211,47 +213,32 @@ opening tag     |
 <a href="2020-09-26">Odkaz stránku 2020-09-26 ve stejném adresáři, ve kterém se nachází současná stránka</a>
 <a href="./2020-09-26">Odkaz stránku 2020-09-26 ve stejném adresáři, ve kterém se nachází současná stránka</a>
 <a href="../2020-09-26">Odkaz stránku 2020-09-26 v nadřazeném adresáři</a>
-<a href="../../2020-09-26">Odkaz stránku 2020-09-26 v adresáři, který se nachází o dva stupně vejš</a>
+<a href="../../2020-09-26">Odkaz stránku 2020-09-26 v adresáři, který se nachází o dva stupně výše</a>
 ```
 
-## Struktura webu
-- stromová struktura
+## Absolutní odkazy vs relativní odkazy
+- absolutní odkazy obsahuje celou adresu protokol + doména + cesta
+- relativní odkazy obsahuje pouze cestu v rámci webu
 
-![img](https://www.exordo.com/blog/wp-content/uploads/2015/03/Structure.png)
-
-- https://eso.vse.cz/~xname/
-- https://eso.vse.cz/~xname/submission/
-- https://eso.vse.cz/~xname/registration/
-- https://eso.vse.cz/~xname/programme/speakers/
-- https://eso.vse.cz/~xname/programme/schedule/
-- https://eso.vse.cz/~xname/about/why-attend/
-- https://eso.vse.cz/~xname/about/committee/
-- https://eso.vse.cz/~xname/about/past-events/
-- https://eso.vse.cz/~xname/about/sponsors/
-- ...
-
-## Typy stránek podle obsahu
-- každý web by měl mít domovskou stránku, který leží v kořenu webu
-- v případě firemního webu např.:
-  - o nás
-  - produkty/služby
-  - kontakty
-  - kariéra
-  - ochrana osobních údajů
-  - obchodní podmínky
-  - sponzoři
+## Navigace
+- Použijeme sémantický tag `<nav>`
+```html
+<nav>
+  <a href=""></a>
+</nav>
+```
 
 ## Domácí úkol
-- Termín odevzdání **Příští Čt 23:59:59** 
+- Termín odevzdání **Příští Čt 23:59:59**
 - nahrát stránky na server eso.vse.cz tak, aby byly dostupné pod odkazy
-  - https://eso.vse.cz/~xname/cv02/
-  - https://eso.vse.cz/~xname/cv02/cheatsheet/
-  - https://eso.vse.cz/~xname/cv02/blog/
-  - https://eso.vse.cz/~xname/cv02/resume/
+  - https://eso.vse.cz/~xname/cv01/
+  - https://eso.vse.cz/~xname/cv01/test/
+  - https://eso.vse.cz/~xname/cv01/blog/
+  - https://eso.vse.cz/~xname/cv01/resume/
 - vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/2
 - používejte pouze HTML5, bez CSS, bez JS!
 
-### Napište HTML5 "tahák" v souboru **/cheatsheet/index.html**
+### Napište HTML5 testovací stránku **/test/index.html**
 - stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
 - jako plnící text lze použít lorem ipsum
 
