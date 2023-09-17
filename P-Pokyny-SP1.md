@@ -1,5 +1,5 @@
 ## Pokyny k SP1
-  - Formulář pro návrh SP1 https://forms.gle/qujUHbGQBuq2ww1Y9 - deadline = konec 6. výukového týdne
+  - Formulář pro návrh SP1 **https://forms.gle/NQFpqLyykCDkdfEd9** - deadline = konec 6. výukového týdne
   - Ostrý deadline pro odevzdání hotové semestrálky: konec 11. výukového týdne
   - Hodnocení průběžně, v pořadí odevzdání first-in-first-out
   - Opravy do obhajoby
