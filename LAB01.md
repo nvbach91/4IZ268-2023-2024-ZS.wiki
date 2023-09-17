@@ -1,24 +1,6 @@
 # Základy tvorby webových stránek
 Jak psát webové stránky pomocí HTML5
 
-## Obsah
-- https://github.com/4iz268/cviceni/tree/master/01-html-uvod/
-- Úvod do HTML
-- Editor + Prohlížeč + Konzole
-- DOCTYPE
-- Tagy vs elementy vs text
-- Párový vs nepárový tag
-- Atribut
-- Vnoření elementů
-- HTML5 tagy
-- Blokový vs inline tag
-- Sémantické tagy
-- Sémantická struktura stránky
-- Základní struktura HTML5
-- Odkazy & přesměrování
-- Struktura webu
-- Typy stránek podle obsahu
-
 ## Úvod do HTML
 - HyperText Markup Language
 - značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
@@ -32,6 +14,16 @@ Jak psát webové stránky pomocí HTML5
 - ve složce `cv01` si vytvořte soubor `index.html` (HTML soubor má příponu `.html`, zobrazení přípony souboru ve Windows si nastavte v nastavení složek)
 - `index.html` je naše domovská stránka
 - tento soubor otevřete v prohlížeči
+
+## Doporučená struktura složek na cvičeních i na serveru eso
+```
+\-- xname      # <-- kořenová složka - tuto složku otevřít ve VSCode
+    \-- cv01   # první týden
+    |-- cv02   # druhý týden
+    |-- cv03   # třetí týden
+    |-- cv04   # čtvrtý týden
+    ...
+```
 
 ## Jak na hezčí odkazy (clean URL, tj. bez přípony .html)
 - Vytvoříme složku (s požadovaným názvem stránky - bez diakritiky) a do ní dáme soubor `index.html` - toto platí pro všechny stránky
