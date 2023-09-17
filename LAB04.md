@@ -164,7 +164,7 @@ main {
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv04x/layouts
 
 ### Termín odevzdání
-- příští Čt 23:59:59
+- 23:59:59 před dalším cvičením
 
 ### Způsob odevzdání
 - Vypracovaný úkol nahrajte na server eso tak, aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zapište je do k tomu vyhrazeného vlákna v [Issues](https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues):

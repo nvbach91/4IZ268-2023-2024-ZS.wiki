@@ -248,14 +248,10 @@ things.filter(() => {});
 
 ## Domácí úkol
 - Vyřešte úlohy, které jsou uvedené v následujícím souboru:
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv06x/homework.js
-- Vypracovaný úkol nahrajte na server eso a na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Postup-odevzdani-DU-pres-Pull-Request)
-- Termín odevzdání příští Čt 23:59:59
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv06x/homework.js,
 
-## Příště
-- operace nad řetězci (string)
-- dokumentový objekt DOM
-- event handlery
-- browser API, globální objekty a funkce
-- manipulace s elementy v DOM
-- formuláře a jejich prvky
+### Termín odevzdání
+- 23:59:59 před dalším cvičením
+
+### Způsob odevzdání
+- Vypracovaný úkol nahrajte na server eso a na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Postup-odevzdani-DU-pres-Pull-Request)

@@ -163,15 +163,14 @@ body {
     - https://www.w3schools.com/icons/fontawesome_icons_intro.asp
   - Při hoveru na položku v levém menu se barva tlačítka změní na zelenou - použijte kombinaci transition + :hover
   - Jestli se vám něco nedaří nastylovat, zeptejte se.
+
+### Termín odevzdání
+- 23:59:59 před dalším cvičením
+
+### Způsob odevzdání
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkaz (doplnit xname) + napište odkaz do určeného vlákna v Issues:
   - https://eso.vse.cz/~xname/cv06/homework/
-- Termín do příští Čt 23:59:59
-
 
 ## POZOR - pokyny pro odevzdání SP1 
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP1
 
-
-## Příště
-- Konzultace SP1
-- Úvod do JavaScriptu
