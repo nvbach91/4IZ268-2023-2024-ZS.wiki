@@ -193,6 +193,23 @@ opening tag     |
 - HTML validator - https://validator.w3.org/
 - [Plugin pro VS Code](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
 
+## Statický web s více stránkami
+- Statický web je web, jehož stránky jsou statické HTML soubory
+- Web se skládá z více stránek, každá stránka by měla zobrazovat svůj vlastní obsah
+- Každá web má svou vlastní strukturu stránek
+- Web musí být provázán navigací (viz dále)
+
+## Typy stránek podle obsahu
+- každý web by měl mít domovskou stránku, který leží v kořenu webu
+- typy stránek v případě firemního webu jsou např.:
+  - o nás
+  - produkty/služby
+  - kontakty
+  - kariéra
+  - ochrana osobních údajů
+  - obchodní podmínky
+  - sponzoři
+
 ## Struktura webu je také stromová
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/2f5230d8-c1f4-47c7-998a-fc406781d5eb)

@@ -1,18 +1,7 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Obsah
-- debugování CSS stylů
-- priorita stylu
-- kombinace CSS pravidel
-- CSS display, position, z-index
-- CSS vícesloupcový layout pomocí float
-- Cvičení - Firemní stránka
-- @media (media queries)
-- responzivní design
-- Domácí úkol
-
-## debugování CSS stylů
+## Debugování CSS stylů
 - v konzoli si zapněte záložku Elements
 - zde si můžete vybírat libovolné elementy a vedle vpravo uvidíte CSS styly
 - lze libovolně měnit a mazat CSS pravidla

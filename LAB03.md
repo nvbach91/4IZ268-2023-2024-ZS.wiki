@@ -35,6 +35,23 @@
 <meta name="description" content="This page is about something awesome!">
 ```
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="school, web development, programming">
+    <meta name="author" content="Nguyen Viet Bach">
+    <meta name="description" content="This page is about something awesome!">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+```
+
 ## Optimalizace obrázků
 - zmenšování rozměru - např. je nesmyslné používat obrázek 4000x5000 na obrazovce 1366x786
 - pokud má obrázek velké rozměry, v image editoru (Malování) ho zmenšete na max. 1920x1080 a poté ho optimalizujte v kompresoru (bezeztrátová komprese):
@@ -60,7 +77,7 @@
 
 ## Atributy `id` a `class`
 - `id` - unikátní identifikátor elementu
-- `class` - název třídy elementu - pro hromadný výběr elementů v CSS
+- `class` - název třídy elementu - pro výběr elementů v CSS
 - používejte smysluplné anglické pojmy, tj. ne `id="x-1"`, `id="x-2"`
 - oddělit slova pomocí pomlčky, např. `id="remote-control"`, `class="sale-item"`
 - hodnota atributu `id` je unikátní v rámci dokumentu - nesmí se opakovat na více místech
@@ -95,20 +112,94 @@
 <a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>
 ```
 
-## Typy stránek podle obsahu
-- každý web by měl mít domovskou stránku, který leží v kořenu webu
-- typy stránek v případě firemního webu jsou např.:
-  - o nás
-  - produkty/služby
-  - kontakty
-  - kariéra
-  - ochrana osobních údajů
-  - obchodní podmínky
-  - sponzoři
+## CSS - kaskádové styly
+- jazyk pro definování vzhledu webové stránky, tj. jak se které elementy na jakém zařízení mají zobrazovat (nebo tisknout)
+- cílem CSS je efektivní design vzhledu stránky
+- možnost animace prvků
+
+## CSS Syntaxe
+- v CSS souboru píšeme tzv. **pravidla**
+- **Pravidlo** se skládá z
+  - selektoru
+  - deklarace stylů (název CSS vlastnosti a její hodnota)
+  - oddělovač mezi deklaracemi
+- syntaxe:
+```css
+selektor { 
+  vlastnost-1: hodnota-1;
+  vlastnost-2: hodnota-2;
+  ...
+}
+```
+- anatomie CSS pravidel
+![image](https://user-images.githubusercontent.com/20724910/66580346-8c136a00-eb7e-11e9-86b7-b4cb90568403.png)
+
+## Jak aplikovat CSS styly do HTML dokumentu
+![image](https://user-images.githubusercontent.com/20724910/66579671-75b8de80-eb7d-11e9-8780-f4ef2e06a6d5.png)
+- **inline** - přímo v atributu `style` nějakého elementu - **!! nepoužívat !!**
+- **internal** - v `<head>` pomocí tagu  `<style>` - **!! nepoužívat !!**
+- **external** - pomocí odkazu na styly v samostatném `.css` souboru pomocí `<link>` 
+- je potřeba oddělit veškeré styly od HTML obsahu, tzn. nepíšeme styly do HTML tagů
+
+## CSS Selektory
+- typy selektorů https://www.w3schools.com/cssref/css_selectors.asp
+  - **tag** selektor - např. `div`
+  - **class** selektor - např. `.post`
+  - **id** selektor - např. `#menu`
+  - **attribute** selektor - např. `[type="button"]`
+  - **pseudo** selektor - např. `button:hover`
+  - selektor **potomka** - např. `div p`
+  - selektor **dítěte** - např. `div > p`
+  - selektor **sourozence** - např. `div + p` a `div ~ p`
+  - **kombinace selektorů** - např. `div.post > p`
+  - **skupina selektorů** - např. `div, p > a, img:hover, .post + #menu`
+
+## CSS Vlastnosti pro aplikování barev
+- barva textu - vlastnost `color` např. `p { color: red; }`
+- barva pozadí 	- vlastnost `background-color` např. `div { background-color: green; }`
+- barva ohraničení - vlastnost `border-color` např. `div { border-color: blue; }`
+
+## CSS Barvy
+- pojmenované - `black`, `white`, `red`, `green`, `blue`, `violet`, `orange`, ...
+- hexadecimální: 
+  - `#000000`, 
+  - `#ffffff`, 
+  - `#ff0000`, 
+  - `#00ff00`, 
+  - `#0000ff`, 
+  - `#abcdef`, ...
+- RGB: 
+  - `rgb(0, 0, 0)`, 
+  - `rgb(255, 255, 255)`, 
+  - `rgb(255, 0, 0)`, 
+  - `rgb(0, 255 ,0)`, ...
+- RGBa: 
+  - `rgba(0, 0, 0, 0.5)`, 
+  - `rgba(255, 255, 255, 0.6)`, 
+  - `rgba(255, 0, 0, 0.7)`, ...
+- HSL: 
+  - `hsl(0, 0, 0)`, 
+  - `hsl(100%, 100%, 100%)`, 
+  - `hsl(100%, 0, 0)`, ...
+- HSLa: 
+  - `hsla(0, 0, 0, 0.5)`, 
+  - `hsla(100%, 100%, 100%, 0.6)`, ...
+
+## CSS Jednotky měření
+![image](https://user-images.githubusercontent.com/20724910/66583600-f24ebb80-eb83-11e9-86aa-0122f82b2de6.png)
+- je jich ještě víc
+
+## CSS vlastnosti - písmo, text, pozadí
+![image](https://user-images.githubusercontent.com/20724910/66583529-cfbca280-eb83-11e9-87b0-1572c8d7ccc9.png)
+
+
+## CSS reference
+- Přehled všech vlastností - https://www.w3schools.com/cssref/default.asp
+- Přehled browser-default vlastností a jejich hodnot - https://www.w3schools.com/cssref/css_default_values.asp
 
 ## Domácí úkol
-- Vytvořte 3 stránky, které představují obsah knihy, která má 3 kapitoly.
-  - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum)
+- Vytvořte web obsahující 3 stránky, které představují jednotlivé kapitoly knihy.
+  - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum, můžete hledat text na internetu)
   - Na každé stránce (kapitole) umístěte navigační odkazy do kapitol 1, 2 a 3
   - Každá kapitola musí mít alespoň 3 podkapitoly
   - Každá stránka bude tedy obsahovat 3 úrovně nadpisů: 1 (název knihy), 1.1 (kapitola), 1.1.1 (podkapitola)
@@ -121,10 +212,15 @@
   - Každá stránka musí obsahovat nějaké HTML entity pro zobrazení speciálních znaků
   - Podkapitoly ukončete horizontální čárou
   - V kódu používejte vhodné sémantické tagy
-  - Stránky nesmí obsahovat žádný CSS
   - Nesnažte se měnit vzhled stránky ani vzhled textu (kromě pomocí k tomu určených tagů jako `strong`, `em`)
   - Průběžně si kontrolujte validitu kódu a formátujte kód
-  - Na konci každé stránky přidejte odkaz na HTML validátor pro validaci dané stránky
+  - Na konci každé stránky přidejte footer s odkazem na HTML validátor pro validaci dané stránky
+- Vytvořte CSS soubor `style.css` a nalinkujte ho ve vytvořených HTML stránek pro změnu stylu
+  - Změňte font stránek z patkový na bezpatkový pomocí CSS vlastnosti `font-family` v selektoru `body`
+  - Elementům jako nadpis, sekce, paragraf, odkaz, atd. přidejte vhodný atribut `class` s vhodnou hodnotou
+  - U nadpisů změňte velikost písma a barvu písma pomocí CSS vlastností `font-size` a `color`
+  - Text v paragrafu zarovnejte do bloku pomocí CSS vlastnosti `text-align`
+  - U odkazů odstraňte podtržení pomocí CSS vlastnosti `text-decoration` a přidejte barvu pozadí pomocí CSS vlastnosti `background-color`
 
 ### Termín odevzdání
 - Příští Čt 23:59:59
