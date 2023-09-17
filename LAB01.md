@@ -181,23 +181,26 @@ opening tag     |
 ```html
 <header>, <section>, <nav>, <article>, <footer>, atd...
 ```
-![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/719ef22c-6486-48bd-9170-90ccada1888e)
+
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/1937b445-fb6a-4aed-a51e-554c810d6327)
 
 ## Sémantická struktura stránky
-- použití sémantických tagů
-![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/5d43ef7c-527f-4051-9dee-0d0ac1d2042a)
+- použití sémantických tagů pro vytváření struktury webu podle
+
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/1443f407-ecb3-4316-86f6-7bedd0f0ade1)
 
 ## Validace stránek a oprava chyb
 - HTML validator - https://validator.w3.org/
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
+- [Plugin pro VS Code](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
 
 ## Struktura webu je také stromová
 
-![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/370d7622-5c61-4427-ba9f-d82ac64d6d0d)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/2f5230d8-c1f4-47c7-998a-fc406781d5eb)
 
 - https://eso.vse.cz/~xname/
 - https://eso.vse.cz/~xname/submission/
 - https://eso.vse.cz/~xname/registration/
+- https://eso.vse.cz/~xname/programme/
 - https://eso.vse.cz/~xname/programme/speakers/
 - https://eso.vse.cz/~xname/programme/schedule/
 - https://eso.vse.cz/~xname/about/why-attend/
@@ -287,7 +290,7 @@ cvXX/
         index.html
 ```
 
-![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/71b492ae-af38-4eae-8c44-7a1dc3d8079a)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/d599531e-3b96-427a-9d28-b580d1102c05)
 
 
 ## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
