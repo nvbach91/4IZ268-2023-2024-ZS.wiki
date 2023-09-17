@@ -150,7 +150,7 @@ body {
 
 ## Domácí úkol
 - Vytvořte následující stránku s uvedeným layoutem pomocí `flexbox`
-  - [Výchozí HTML](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv05x/layouts/task-dashboard.html)
+  - [Výchozí HTML](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv05x/layouts/task-dashboard.html)
   - [Náhled řešení 1](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv05x/layouts/task-dashboard.png?raw=true)
   - [Náhled řešení 2](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv05x/layouts/task-dashboard-with-content.png?raw=true)
   - [Náhled řešení X](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv05x/layouts/task-dashboard-with-content-x.png?raw=true)

@@ -67,8 +67,8 @@ main {
 
 ## Cvičení - Firemní stránka
 - Nastylujte následující úvodní stránku firmy
-- Náhled: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv04x/company/index.png
-- Výchozí HTML: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv04x/company/raw.html
+- Náhled: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/company/index.png
+- Výchozí HTML: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/company/raw.html
 - Obrázky:
   - https://linkedinbackground.com/download/Business-HQ.jpg
   - https://www.raconteur.net/wp-content/uploads/2016/11/increase-productivity.jpg

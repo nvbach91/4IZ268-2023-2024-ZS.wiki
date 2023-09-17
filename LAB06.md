@@ -248,7 +248,7 @@ things.filter(() => {});
 
 ## Domácí úkol
 - Vyřešte úlohy, které jsou uvedené v následujícím souboru:
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv06x/homework.js,
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv06x/homework.js,
 
 ### Termín odevzdání
 - 23:59:59 před dalším cvičením

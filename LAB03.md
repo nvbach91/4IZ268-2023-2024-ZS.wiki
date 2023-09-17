@@ -116,7 +116,7 @@ selektor {
  
 ## Cvičení
 - Vyzkoušejte uvedené CSS vlastnosti na následujícím HTML dokumentu
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv03x/pokemons/index.html
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/pokemons/index.html
   - Barva textu (color)
   - Typ a velikost písma (font-family, font-weight, font-style, font-size, ...)
   - Odřádkování (line-height)
@@ -131,8 +131,8 @@ selektor {
 ## Domácí úkol
 - používejte pouze **HTML5** a **externí CSS**, bez JS!
 - nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené, používejte `class` selektory a kombinujte je, kde to dává smysl.
-  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv03x/task/index.html
-  - náhled řešení: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/master/www/nguv03/cv03x/task/solution.png
+  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/task/index.html
+  - náhled řešení: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/task/solution.png
 - nahrát úkol na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv03/
 - odkaz na tuto stránku napište do k tomu vyhrazehéno vlákna v Issues https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues
 
