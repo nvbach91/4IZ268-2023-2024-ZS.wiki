@@ -26,8 +26,8 @@
 - Webové prohlížeče
 ![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/3c83d562-9c58-4796-a225-f6c76dff29c3)
 
-- Textový editor, IDE
-  - **VS Code**
+- Editor kódu
+  - **[VS Code](https://code.visualstudio.com/)**
   - Sublime 3
   - Atom
   - IntelliJ IDEA

@@ -1,5 +1,5 @@
-# Základy tvorby webových stránek
-Jak psát webové stránky pomocí HTML5
+# Tvorba webových stránek
+- https://4iz268.github.io/cviceni/
 
 ## Nastavení lokálního serveru pro usnadnění vývoje
 - Instalace pluginů ve VSCode:

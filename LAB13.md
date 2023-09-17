@@ -1,4 +1,5 @@
-# Vývoj webových aplikací
+# Vývoj webových aplikací - JavaScript
+- https://4iz268.github.io/cviceni/
 
 ## Obsah
 - Procvičování OAuth - Facebook

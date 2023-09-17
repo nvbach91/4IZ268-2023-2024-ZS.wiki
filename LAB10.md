@@ -1,4 +1,5 @@
 # Vývoj webových aplikací - JavaScript
+- https://4iz268.github.io/cviceni/
 
 ## Postřehy z opravy domácího úkolu (JavaScript Caesarova šifra)
 - `element.innerHTML += '<li>item</li>';`

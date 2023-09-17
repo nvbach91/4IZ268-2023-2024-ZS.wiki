@@ -1,4 +1,5 @@
-# Vývoj webových stránek - HTML+CSS
+# Tvorba webových stránek
+- https://4iz268.github.io/cviceni/
 
 ## Obsah
 - Řešení posledního domácího úkolu

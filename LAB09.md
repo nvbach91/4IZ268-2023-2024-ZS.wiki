@@ -1,4 +1,5 @@
 # Vývoj webových aplikací - JavaScript
+- https://4iz268.github.io/cviceni/
 
 ## Oprava domácího úkolu (JavaScript)
 - Pokud byste chtěli dostat nějakou hodnotu současného datumu, lze využít `new Date()`

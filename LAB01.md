@@ -1,5 +1,5 @@
-# Základy tvorby webových stránek
-Jak psát webové stránky pomocí HTML5
+# Tvorba webových stránek
+- https://4iz268.github.io/cviceni/
 
 ## Úvod do HTML
 - HyperText Markup Language
@@ -30,7 +30,7 @@ Jak psát webové stránky pomocí HTML5
 - odkaz na tuto stránku bude ceska k této složce
 
 ## DOCTYPE
-- deklarace typu dokumentu a říká, jaký [Document Type Declaration/Definition - DTD](https://www.w3schools.com/html/html_basic.asp) se má používat v dané stránce
+- deklarace typu dokumentu - říká, jaký [Document Type Declaration/Definition - DTD](https://www.w3schools.com/html/html_basic.asp) se má používat
 - DTD obsahuje popis syntaxe a výčet validních tagů
 - říká user-agentovi (prohlížeč, roboti, ...), jak si stránku má interpretovat
 - HTML5, HTML 4.01 Strict, XHTML 1.0 Strict - **dnes už pouze HTML5**
@@ -175,12 +175,6 @@ opening tag     |
 ![image](https://user-images.githubusercontent.com/20724910/95195233-8e7ec300-07d6-11eb-9219-e3d1a839c7a8.png)
 
 
-## Zobrazení zdrojového kódu stránky v prohlížeči
-- (Chrome) F12, záložka Source
-
-## Zobrazení objektového modelu stránky v prohlížeči
-- (Chrome) F12, záložka Elements
-
 ## Sémantické tagy
 - názvy těchto tagů nesou význam a tím dává obsahu význam
 - https://www.w3schools.com/html/html5_semantic_elements.asp
@@ -197,10 +191,9 @@ opening tag     |
 - HTML validator - https://validator.w3.org/
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
-## Příklad struktury webu
-- stromová struktura
+## Struktura webu je také stromová
 
-![img](https://www.exordo.com/blog/wp-content/uploads/2015/03/Structure.png)
+![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/370d7622-5c61-4427-ba9f-d82ac64d6d0d)
 
 - https://eso.vse.cz/~xname/
 - https://eso.vse.cz/~xname/submission/
@@ -238,63 +231,64 @@ opening tag     |
 - je potřeba dbát na kontext, tj. to že vám funguje lokálně neznamená, že bude fungovat i na serveru
 - proto je nejbezpečnější používat relativní odkazy - tím zajistíme funkčnost webu v případě migrace na jiný server
 
-## Souborový systém
+## Souborový systém statického webu
 ```
-cvXX
+cvXX/
 │   index.html
-├───about
+├───about/
 │   │   index.html
-│   └───team
+│   └───team/
 │       │   index.html
-│       └───leadership
+│       └───leadership/
 │           │   index.html
-│           └───board
+│           └───board/
 │                   index.html
-├───assets
-│   ├───css
+├───assets/
+│   ├───css/
 │   │       styles.css
-│   ├───img
+│   ├───img/
 │   │       pikachu.jpg
 │   │       squirtle.jpg
 │   │       charmander.jpg
 │   │       bulbasaur.jpg
-│   └───js
+│   └───js/
 │           scripts.js
-├───contact
+├───contact/
 │       index.html
-├───events
+├───events/
 │   │   index.html
-│   ├───past
+│   ├───past/
 │   │       index.html
-│   └───upcoming
+│   └───upcoming/
 │           index.html
-├───news
+├───news/
 │   │   index.html
-│   └───2020
+│   └───2020/
 │       │   index.html
-│       ├───01
+│       ├───01/
 │       │       index.html
-│       ├───02
+│       ├───02/
 │       │       index.html
-│       ├───03
+│       ├───03/
 │       │       index.html
-│       ├───04
+│       ├───04/
 │       │       index.html
-│       ├───05
+│       ├───05/
 │       │       index.html
-│       ├───06
+│       ├───06/
 │       │       index.html
-│       ├───07
+│       ├───07/
 │       │       index.html
-│       ├───08
+│       ├───08/
 │       │       index.html
-│       └───09
+│       └───09/
 │               index.html
-└───team
+└───team/
         index.html
 ```
 
-![image](https://user-images.githubusercontent.com/20724910/66257347-3747ac00-e798-11e9-9860-736390a8f4de.png)
+![image](https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/71b492ae-af38-4eae-8c44-7a1dc3d8079a)
+
 
 ## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
 - tvorba cest k souborům a složkám
