@@ -372,6 +372,9 @@ cvXX/
   - zde bude navigace s odkazy na všechny 4 vytvořené stránky 
   - tuto stejnou navigaci vložte i do ostatních stránek
   - vyzkoušejte navigaci proklikem na všech stránkách
+- Všechny stránky zvalidujte v HTML validátoru a poté přidejte odkaz pro validaci stránky do každé stránky (viz obr. níže)
+
+![image](https://user-images.githubusercontent.com/20724910/135747967-ed850eaf-6415-4566-95ef-e83fe9586d0c.png)
 
 ### Termín odevzdání
 - **Příští Čt 23:59:59**
@@ -385,5 +388,5 @@ cvXX/
   - https://eso.vse.cz/~xname/cv01/blog/
   - https://eso.vse.cz/~xname/cv01/resume/
 - otestovat funkčnost webu jeho zobrazením a proklikem
-- vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/2
+- vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/
 

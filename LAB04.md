@@ -1,32 +1,13 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Obsah
-- GitHub usernames
-- Doplnění cv03
-- CSS - kaskádové styly
-- Syntaxe CSS pravidel
-- Jak aplikovat styly do HTML dokumentu
-- Selektory
-- Kaskádovost a priorita stylů
-- Vlastnosti pro aplikování barev
-- Barvy
-- Jednotky měření
-- CSS vlastnosti - písmo, text, pozadí
-- CSS vnitřní okraj, ohraničení a vnější okraj
-- CSS Box model
-- Zobrazení, pozicování
-- Pseudo třídy a pseudo elementy
-- Domácí úkol
-
 ## CSS - kaskádové styly
-- jazyk pro definování vzhledu webové stránky, 
-  - tj. jak se které elementy na jakém zařízení mají zobrazit (nebo tisknout)
+- jazyk pro definování vzhledu webové stránky, tj. jak se které elementy na jakém zařízení mají zobrazovat (nebo tisknout)
 - cílem CSS je efektivní design vzhledu stránky
 - možnost animace prvků
 
-## Syntaxe CSS pravidel
-- V CSS souboru se nacházejí **pravidla**
+## Syntaxe CSS
+- v CSS souboru píšeme tzv. **pravidla**
 - **Pravidlo** se skládá z
   - selektoru - tj. co, kde, který, jaký
   - deklarace stylů - tj. jak, čím
