@@ -297,7 +297,7 @@ cvXX/
 - tvorba cest k souborům a složkám
   - `.` znamená aktuální adresář
   - `..` znamená adresář nad aktuálním adresářem
-  - např. `./events/upcoming`, `../../about/`, `./img/pikachu.jpg`
+  - např. `./events/upcoming/`, `../../about/`, `./img/pikachu.jpg`
 - nechť máme následující strukturu složek, vytvořte následující relativní odkazy **bez použití kořenové složky**
   - odkaz ze stránky `contact` na stránku `events`
   - odkaz ze stránky `team` na stránku `past events`
@@ -315,7 +315,7 @@ cvXX/
   - odkaz ze stránky `board` na soubor `styles.css`
   - odkaz ze stránky `board` na soubor `charmander.jpg`
 - kde se aktuálně nacházím, pokud je následující cesta validní?
-  - `./events/upcoming`
+  - `./events/upcoming/`
   - `../../about/`
   - `./img/pikachu.jpg`
   - `../2020/01.jpg`
@@ -325,13 +325,35 @@ cvXX/
 - Jedná se o seznam navigačních odkazů, který je umístěn v záhlaví každé stránky
 - Použijeme sémantický tag `<nav>`
 ```html
+<!-- Navigation on page / -->
 <nav>
   <a href="./">Homepage</a>
-  <a href="./about">About</a>
-  <a href="./contact">Contact</a>
-  <a href="./articles">Articles</a>
-  <a href="./articles/web-development">Web Development</a>
-  <a href="./articles/web-technologies">Web Technologies</a>
+  <a href="./about/">About</a>
+  <a href="./contact/">Contact</a>
+  <a href="./articles/">Articles</a>
+  <a href="./articles/web-development/">Web Development</a>
+  <a href="./articles/web-technologies/">Web Technologies</a>
+</nav>
+```
+<!-- Navigation on page articles/ -->
+<nav>
+  <a href="../">Homepage</a>
+  <a href="../about/">About</a>
+  <a href="../contact/">Contact</a>
+  <a href="./">Articles</a>
+  <a href="./web-development/">Web Development</a>
+  <a href="./web-technologies/">Web Technologies</a>
+</nav>
+```
+```html
+<!-- Navigation on page /articles/web-development -->
+<nav>
+  <a href="../../">Homepage</a>
+  <a href="../../about/">About</a>
+  <a href="../../contact/">Contact</a>
+  <a href="../">Articles</a>
+  <a href="./">Web Development</a>
+  <a href="../web-technologies/">Web Technologies</a>
 </nav>
 ```
 - Relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
