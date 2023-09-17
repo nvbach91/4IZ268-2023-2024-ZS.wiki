@@ -297,7 +297,7 @@ cvXX/
 - tvorba cest k souborům a složkám
   - `.` znamená aktuální adresář
   - `..` znamená adresář nad aktuálním adresářem
-  - např. `'./events/upcoming'`, `'../../about/'`, `'./img/pikachu.jpg'`
+  - např. `./events/upcoming`, `../../about/`, `./img/pikachu.jpg`
 - nechť máme následující strukturu složek, vytvořte následující relativní odkazy **bez použití kořenové složky**
   - odkaz ze stránky `contact` na stránku `events`
   - odkaz ze stránky `team` na stránku `past events`
@@ -315,37 +315,37 @@ cvXX/
   - odkaz ze stránky `board` na soubor `styles.css`
   - odkaz ze stránky `board` na soubor `charmander.jpg`
 - kde se aktuálně nacházím, pokud je následující cesta validní?
-  - `'./events/upcoming'`
-  - `'../../about/'`
-  - `'./img/pikachu.jpg'`
-  - `'../2020/01.jpg'`
-  - `'/about/team/leadership/'`
+  - `./events/upcoming`
+  - `../../about/`
+  - `./img/pikachu.jpg`
+  - `../2020/01.jpg`
+  - `/about/team/leadership/`
 
 ## Navigace webu
 - Jedná se o seznam navigačních odkazů, který je umístěn v záhlaví každé stránky
 - Použijeme sémantický tag `<nav>`
 ```html
 <nav>
-  <a href="/">Homepage</a>
-  <a href="/about">About</a>
-  <a href="/contact">Contact</a>
-  <a href="/articles">Articles</a>
-  <a href="/articles/web-development">Web Development</a>
-  <a href="/articles/web-technologies">Web Technologies</a>
+  <a href="./">Homepage</a>
+  <a href="./about">About</a>
+  <a href="./contact">Contact</a>
+  <a href="./articles">Articles</a>
+  <a href="./articles/web-development">Web Development</a>
+  <a href="./articles/web-technologies">Web Technologies</a>
 </nav>
 ```
-- Relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nacháyí
+- Relativní odkazy v navigaci se mohou lišit v závislosti na tom, na které stránce se navigace nachází
 
 ## Domácí úkol
-1. Vytvořte HTML5 testovací stránku **/test**
+- Vytvořte HTML5 testovací stránku **/test**
   - stránka, kde jsou použity různé tagy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
   - jako plnící text lze použít lorem ipsum
-1. Vytvořte stránku obsahující několik článků blogu **/blog**
+- Vytvořte stránku obsahující několik článků blogu **/blog**
   - používejte sémantické tagy pro k tomu určené obsahy
   - jako plnící text lze použít lorem ipsum
-1. Vytvořte stránku životopisu nějaké známé osobnosti **/resume**
+- Vytvořte stránku životopisu nějaké známé osobnosti **/resume**
   - můžete hledat informace na internetu
-1. Vytvořte domovskou stránku **/**
+- Vytvořte domovskou stránku **/**
   - zde bude navigace s odkazy na všechny 4 vytvořené stránky 
   - tuto stejnou navigaci vložte i do ostatních stránek
   - vyzkoušejte navigaci proklikem na všech stránkách
