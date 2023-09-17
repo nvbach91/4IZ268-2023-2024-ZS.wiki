@@ -96,7 +96,7 @@ element.addEventListener('submit',    () => {});
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv09x/pokedex
 
 ## Domácí úkol
-- Vyřešte následující úlohu a nahrajte řešení na server eso tak, aby bylo dostupné přes odkaz (doplňte xname) https://eso.vse.cz/~xname/cv09/homework/ + odevzdat přes GitHub PullRequest - [návod](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
+- Vyřešte následující úlohu a nahrajte řešení na server eso tak, aby bylo dostupné přes odkaz (doplňte xname) https://eso.vse.cz/~xname/cv09/homework/ + odevzdat přes GitHub PullRequest - [návod](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Postup-odevzdani-DU-pres-Pull-Request)
 - Zadání: https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv09x/homework
 - Termín odevzdání příští Čt 23:59:59
 

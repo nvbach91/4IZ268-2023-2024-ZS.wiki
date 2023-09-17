@@ -130,7 +130,8 @@ clearTimeout(timeoutId);
 </html>
 ```
 
-## jQuery - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Tutorial-jQuery
+## jQuery
+- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Tutorial-jQuery
 
 ## JSON
 - JavaScript Object Notation
@@ -340,4 +341,4 @@ $.when(
 
 
 ## Návrh SP2
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP2
+- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP2

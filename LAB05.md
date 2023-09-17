@@ -185,6 +185,6 @@ main {
 
 ## Zadání SP1
 - pomalu se začněte věnovat návrhu semestrální práce. termín je do konce desátého výukového týdne
-- Pokyny viz: https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP1
+- Pokyny viz: https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP1
 
 

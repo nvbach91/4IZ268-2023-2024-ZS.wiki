@@ -51,7 +51,7 @@
 opening tag     |
               closing tag
 ```
-- nepárový tag má pouze první část - do nich nelze vnořit další tagy nebo text
+- nepárový tag má pouze první část - do nich nelze vnořit další tagy ani text
 ```html
 <tag>
 ```
@@ -191,7 +191,7 @@ opening tag     |
 
 ## Validace stránek a oprava chyb
 - HTML validator - https://validator.w3.org/
-- [Plugin pro VS Code](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
+- [Plugin pro VS Code](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
 
 ## Struktura webu je také stromová
 
@@ -361,5 +361,6 @@ cvXX/
   - https://eso.vse.cz/~xname/cv01/test/
   - https://eso.vse.cz/~xname/cv01/blog/
   - https://eso.vse.cz/~xname/cv01/resume/
+- otestovat funkčnost webu jeho zobrazením a proklikem
 - vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/2
 

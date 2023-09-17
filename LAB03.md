@@ -2,23 +2,23 @@
 - https://4iz268.github.io/cviceni/
 
 ## Nastavení lokálního serveru pro usnadnění vývoje
-- Instalace pluginů ve VSCode:
+- Instalace pluginů ve VS Code:
 
 ![image](https://user-images.githubusercontent.com/20724910/65823070-9e70d800-e24f-11e9-9f8d-8c1c0f39788e.png)
 
-- **Live Server** - VSCode Plugin, automatické znovunačtení stránky po jakékoliv změně ve zdrojovém souboru - **už nemusíte mačkat Refresh**
-  - Ve VSCode si nainstalujte tento plugin
+- **Live Server** - VS Code Plugin, automatické znovunačtení stránky po jakékoliv změně ve zdrojovém souboru - **už nemusíte mačkat Refresh**
+  - Ve VS Code si nainstalujte tento plugin
   - Použití:
     - pravý klik na editor a vybrat `Open with Live Server`
     - tím se spustí lokální server a otevře se vám prohlížeč na adrese http://localhost:5500/...
-    - první část URL cesty představuje kořenový adresář ve VSCode
+    - první část URL cesty představuje kořenový adresář ve VS Code
     - pro zastavení serveru vyberte `Stop Live Server`
 
-## Automatické formátování zdrojáku HTML ve VSCode
+## Automatické formátování zdrojového kódu HTML ve VS Code
 - `Alt + Shift + F` nebo pravý klik + vybrat `Format Document`
 
 ## Automatická kontrola chyb při psaní HTML on-the-fly
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
+- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code
 
 
 ## Další HTML5 tagy
@@ -110,8 +110,8 @@
   - sponzoři
 
 ## Domácí úkol
-- Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VSCode Pluginu a validátoru 
-  - Návod [zde](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
+- Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VS Code Pluginu a validátoru 
+  - Návod [zde](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VS-Code)
   - validátor https://validator.w3.org
 - Úkoly nahrajte na server eso tak, aby byly dostupné pod odkazy:
   - https://eso.vse.cz/~xname/cv03/

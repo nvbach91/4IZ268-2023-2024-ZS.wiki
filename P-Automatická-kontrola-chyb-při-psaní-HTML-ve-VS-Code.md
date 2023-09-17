@@ -1,5 +1,5 @@
-## Automatická kontrola chyb při psaní HTML ve VSCode
-- nainstalujte si ve VSCode Plugin - [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
+## Automatická kontrola chyb při psaní HTML ve VS Code
+- nainstalujte si ve VS Code Plugin - [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
 - do kořenové složky (`4IZ268`) si vytvořte soubor `.htmlhintrc` a s následujícím obsahem:
 ```json
 {
@@ -32,7 +32,7 @@
 ![image](https://user-images.githubusercontent.com/20724910/65822992-09211400-e24e-11e9-9c13-418ebf870080.png)
 
 - tento plugin nezachytává úplně všechny chyby 
-- HTML validátor https://validator.w3.org/ lze také instalovat jako plugin v VSCode
+- HTML validátor https://validator.w3.org/ lze také instalovat jako plugin v VS Code
 
 ![image](https://user-images.githubusercontent.com/20724910/211028523-94b7115c-ad28-4ef7-ad08-56954a518170.png)
 

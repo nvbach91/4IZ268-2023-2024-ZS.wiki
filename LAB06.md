@@ -169,7 +169,7 @@ body {
 
 
 ## POZOR - pokyny pro odevzdání SP1 
-- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP1
+- https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP1
 
 
 ## Příště

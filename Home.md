@@ -18,9 +18,9 @@
   - d. 40b - závěrečný test
 - Z každé hlavní části b, c, d je potřeba získat alespoň polovinu bodů, tj. min. 13b, 13b a 20b
 - Projekt 1 - HTML + CSS - Statické stránky
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP1
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP1
 - Projekt 2 - HTML + CSS + JS - Aplikace
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/Pokyny-SP2 
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP2 
 
 ## Nástroje pro vývoj
 - Webové prohlížeče
