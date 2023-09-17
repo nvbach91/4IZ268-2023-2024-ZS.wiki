@@ -12,7 +12,7 @@
 - styly se přepisují u shodných vlastností - viz **Developer Tools**
 - `inline` > `internal` > `external` > `browser-default`
 - podle pořadí zápisu
-- podle specifičnosti
+- podle specificity
 
 ## CSS vnitřní okraj, ohraničení a vnější okraj
 ![image](https://user-images.githubusercontent.com/20724910/66583489-ba477880-eb83-11e9-93bf-fb84d7030dcd.png)
