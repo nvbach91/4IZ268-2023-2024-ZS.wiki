@@ -1,7 +1,7 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Úvod do HTML
+## HTML
 - HyperText Markup Language
 - značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
 - obsah stránky anotujeme pomocí HTML značek (HTML tagů), tím mu dáváme význam a vytváříme jeho strukturu.
