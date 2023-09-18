@@ -1,13 +1,6 @@
 # Vývoj webových aplikací - JavaScript
 - https://4iz268.github.io/cviceni/
 
-## Obsah
-- Formulářové prvky
-- JavaScript - úvod
-- JavaScript - jak ho použít
-- Základy programování v JS
-- Domácí úkol, způsob odevzdání kódu
-
 ## Formulář: form, input, button
 - https://www.w3schools.com/html/html_forms_attributes.asp
 - https://www.w3schools.com/html/html_form_elements.asp
