@@ -1,16 +1,6 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Obsah
-- CSS transition, transform, filter
-- CSS animation
-- CSS spinner
-- CSS flexbox layout
-- HTML `<link>` a `<meta>`
-- Multimédia - obrázky, ikony, web fonty, audio
-- SVG v rychlosti
-- Domácí úkol
-
 ## Retrospekt
 - Formátování kódu - použijte automatický formátovač `Ctrl+Alt+F` + pluginy
 - Hondoty atributů psát vždy v angličtině, pojmenovat podle toho, co element obsahuje/je
