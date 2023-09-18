@@ -93,10 +93,10 @@ element.addEventListener('submit',    () => {});
   - Highlight the clicked item
   - Remove individual items
   - Remove all items
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv09x/pokedex
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv07x/pokedex
 
 ## Domácí úkol
-- Zadání: https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv09x/homework
+- Zadání: https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv07x/homework
 
 ### Termín odevzdání
 - 23:59:59 před dalším cvičením
