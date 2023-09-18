@@ -539,7 +539,7 @@ cvXX/
 
 ### Způsob odevzdání
 - Stránky zveřejňujte na serveru eso pod odkazy
-  - https://eso.vse.cz/~xname/cv03/book/chapter1/
-  - https://eso.vse.cz/~xname/cv03/book/chapter2/
-  - https://eso.vse.cz/~xname/cv03/book/chapter3/
+  - https://eso.vse.cz/~xname/cv01/book/chapter1/
+  - https://eso.vse.cz/~xname/cv01/book/chapter2/
+  - https://eso.vse.cz/~xname/cv01/book/chapter3/
 - Odkazy vypište do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/
