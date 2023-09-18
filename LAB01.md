@@ -519,9 +519,9 @@ cvXX/
 - vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/
 
 ## Bonusový domácí úkol
-- Vytvořte web obsahující 3 stránky, které představují jednotlivé kapitoly knihy.
+- Vytvořte další 3 stránky, které představují jednotlivé kapitoly knihy, a 1 stránku, která představuje titulní stranu této knihy
   - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum, můžete hledat text na internetu)
-  - Na každé stránce (kapitole) umístěte navigační odkazy do kapitol 1, 2 a 3
+  - Na každé stránce umístěte navigační odkazy do kapitol 1, 2 a 3
   - Každá kapitola musí mít alespoň 3 podkapitoly
   - Každá stránka bude tedy obsahovat 3 úrovně nadpisů: 1 (název knihy), 1.1 (kapitola), 1.1.1 (podkapitola)
   - Používejte vhodné tagy pro název knihy, kapitol a podkapitol
@@ -539,6 +539,7 @@ cvXX/
 
 ### Způsob odevzdání
 - Stránky zveřejňujte na serveru eso pod odkazy
+  - https://eso.vse.cz/~xname/cv01/book/
   - https://eso.vse.cz/~xname/cv01/book/chapter1/
   - https://eso.vse.cz/~xname/cv01/book/chapter2/
   - https://eso.vse.cz/~xname/cv01/book/chapter3/
