@@ -544,3 +544,13 @@ cvXX/
   - https://eso.vse.cz/~xname/cv01/book/chapter2/
   - https://eso.vse.cz/~xname/cv01/book/chapter3/
 - Odkazy vypište do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/
+
+<!--
+
+- Vytvořte CSS soubor `style.css` a nalinkujte ho ve vytvořených HTML stránek pro změnu stylu
+  - Změňte font stránek z patkový na bezpatkový pomocí CSS vlastnosti `font-family` v selektoru `body`
+  - Elementům jako nadpis, sekce, paragraf, odkaz, atd. přidejte vhodný atribut `class` s vhodnou hodnotou
+  - U nadpisů změňte velikost písma a barvu písma pomocí CSS vlastností `font-size` a `color`
+  - Text v paragrafu zarovnejte do bloku pomocí CSS vlastnosti `text-align`
+  - U odkazů odstraňte podtržení pomocí CSS vlastnosti `text-decoration` a přidejte barvu pozadí pomocí CSS vlastnosti `background-color`
+-->
