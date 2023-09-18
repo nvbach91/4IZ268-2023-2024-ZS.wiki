@@ -518,3 +518,28 @@ cvXX/
 - otestovat funkčnost webu jeho zobrazením a proklikem
 - vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/
 
+## Bonusový domácí úkol
+- Vytvořte web obsahující 3 stránky, které představují jednotlivé kapitoly knihy.
+  - Textový obsah stránky musí dávat smysl (nepoužívejte lorem ipsum, můžete hledat text na internetu)
+  - Na každé stránce (kapitole) umístěte navigační odkazy do kapitol 1, 2 a 3
+  - Každá kapitola musí mít alespoň 3 podkapitoly
+  - Každá stránka bude tedy obsahovat 3 úrovně nadpisů: 1 (název knihy), 1.1 (kapitola), 1.1.1 (podkapitola)
+  - Používejte vhodné tagy pro název knihy, kapitol a podkapitol
+  - Každá kapitola musí mít vlastní Obsah (Table of content) s klikatelnými odkazy na jednotlivé podkapitoly
+  - Přidejte Odkaz "zpět na obsah" v každém nadpisu podkapitoly a na konci každé podkapitoly
+  - Každá stránka musí obsahovat minimálně 1 tabulku s min. 5 sl. a 10 ř., každá tabulka musí mít vlastní popisek
+  - Každá stránka musí obsahovat minimálně 1 obrázek s popiskem
+  - Každá stránka musí obsahovat minimálně 1 seznam (kromě ToC)
+  - Každá stránka musí obsahovat nějaké HTML entity pro zobrazení speciálních znaků
+  - Podkapitoly ukončete horizontální čárou
+  - V kódu používejte vhodné sémantické tagy
+  - Nesnažte se měnit vzhled stránky ani vzhled textu (kromě pomocí k tomu určených tagů jako `strong`, `em`)
+  - Průběžně si kontrolujte validitu kódu a formátujte kód
+  - Na konci každé stránky přidejte footer s odkazem na HTML validátor pro validaci dané stránky
+
+### Způsob odevzdání
+- Stránky zveřejňujte na serveru eso pod odkazy
+  - https://eso.vse.cz/~xname/cv03/book/chapter1/
+  - https://eso.vse.cz/~xname/cv03/book/chapter2/
+  - https://eso.vse.cz/~xname/cv03/book/chapter3/
+- Odkazy vypište do https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/
