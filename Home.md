@@ -1,7 +1,22 @@
 # 4IZ268-2023-2024-ZS Organizační info
 
 ## Cvičení
-- viz menu vpravo
+Viz menu vpravo
+| Datum      | Cvičení   |                |
+|------------|-----------|----------------|
+| 22.09.2023 | LAB01     |                |
+| 29.09.2023 | ~~LAB02~~ | Svátek         |
+| 06.10.2023 | LAB03     |                |
+| 13.10.2023 | LAB04     |                |
+| 20.10.2023 | LAB05     |                |
+| 27.10.2023 | LAB06     |                |
+| 03.11.2023 | LAB07     |                |
+| 10.11.2023 | ~~LAB08~~ | Inovační týden |
+| 17.11.2023 | ~~LAB09~~ | Svátek         |
+| 24.11.2023 | LAB10     |                |
+| 01.12.2023 | LAB11     |                |
+| 08.12.2023 | LAB12     |                |
+| 15.12.2023 | LAB13     |                |
 
 ## Organizační věci
 - Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky
