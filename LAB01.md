@@ -196,7 +196,7 @@ opening tag     |
 ## Statický web s více stránkami
 - Statický web je web, jehož stránky jsou statické HTML soubory
 - Web se skládá z více stránek, každá stránka by měla zobrazovat svůj vlastní obsah
-- Každá web má svou vlastní strukturu stránek
+- Každý web má svou vlastní strukturu stránek
 - Web musí být provázán navigací (viz dále)
 
 ## Typy stránek podle obsahu
