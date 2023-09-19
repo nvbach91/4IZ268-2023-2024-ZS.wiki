@@ -489,7 +489,7 @@ cvXX/
 
 ## Domácí úkol
 - Vytvořte HTML5 testovací stránku `/test`
-  - stránka, kde jsou použity různé tagy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
+  - stránka, kde jsou použity různé tagy: nadpisy různých úrovní, paragrafy, zvýraznění textu, odkazy, obrázky, tabulky, seznamy, semantické tagy, HTML entity, atd.
   - jako plnící text lze použít lorem ipsum
 - Vytvořte stránku obsahující několik článků blogu `/blog`
   - používejte sémantické tagy pro k tomu určené obsahy
