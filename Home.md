@@ -39,6 +39,7 @@ Viz menu vpravo
 
 ## Nástroje pro vývoj
 - Webové prohlížeče
+
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/a9c8b433-7415-45fd-aa2e-78bd3fe4b5b2)
 
 - Editor kódu
