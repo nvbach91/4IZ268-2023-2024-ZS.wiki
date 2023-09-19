@@ -74,12 +74,9 @@ body {
 
 ![image](https://user-images.githubusercontent.com/20724910/67530937-084e9700-f6c1-11e9-8f51-66bcfe3b60b0.png)
 
-## HTML `<link>` a `<meta>`
+## HTML `<link>`
 ```html
 <meta charset="UTF-8">
-<meta name="description" content="popisek stránek...">
-<meta name="author" content="autor stránky">
-<meta name="keywords" content="klíčová slova, ...">
 <link rel="canonical" href="https://abc.com/xyz">
 <link rel="stylesheet" href="./css/main.css">
 
