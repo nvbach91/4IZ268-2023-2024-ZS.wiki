@@ -44,23 +44,24 @@ Viz menu vpravo
 
 - Editor kódu
   - **[VS Code](https://code.visualstudio.com/)**
-  - Sublime 3
+  - Sublime Text
   - Atom
-  - IntelliJ IDEA
+  - IntelliJ
   - Notepad++
 
 ## Server eso.vse.cz
-- Putty/WinSCP/FileZilla
-- Musíte být připojeni na školní síť nebo na VPN (návod na [vpn.vse.cz](https://vpn.vse.cz))
-- Protocol:	SFTP
-- Hostname:	eso.vse.cz
-- Port: 22
-- Username: xname do InSIS
-- Password: heslo do InSIS
-- kdo nemá účet, napište email správci serveru
+- FTP klient: [WinSCP](https://winscp.net/) nebo [FileZilla](https://filezilla-project.org/)
+- Přístup možný pouze ze školní sítě nebo z VPN (návod na [vpn.vse.cz](https://vpn.vse.cz))
+- nastavení:
+  - Protocol: SFTP
+  - Hostname: eso.vse.cz
+  - Port: 22
+  - Username: xname do InSIS
+  - Password: heslo do InSIS
+- kdo nemá účet, napíše email [správci serveru eso.vse.cz](https://eso.vse.cz)
 
 ## Jak nahrát stránky na server eso.vse.cz
-- Po příhlášení na server uvidíte složku `public_html` - jedná se o symlink na složku `/home/httpd/html/users/xname/`
+- Po příhlášení uvidíte složku `public_html` - jedná se o symlink na složku `/home/httpd/html/users/xname/`
 - Pokud ji nevidíte, klikněte na ikonu "domeček", která Vás vrátí na Váš domovský adresář na serveru `/home/xname/`, tady byste měli najít složku `public_html`
 
 ![image](https://user-images.githubusercontent.com/20724910/193059355-ab4f3a22-9664-4aaa-80bb-f1ae67860603.png)
