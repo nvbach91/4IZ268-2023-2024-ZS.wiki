@@ -27,7 +27,7 @@
 
 ![image](https://user-images.githubusercontent.com/20724910/69883337-fcfc1600-12d3-11ea-895b-9977d13d1015.png)
 
-![image](https://user-images.githubusercontent.com/20724910/69883406-5fedad00-12d4-11ea-94ca-b64aaac9bb1d.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/b3a9b1a2-7d4f-4a4e-9cfa-8413d373463b)
 
 - Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace týkající se SP mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull requestu.
 
