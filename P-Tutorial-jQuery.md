@@ -177,7 +177,7 @@ const studentElements = [];
 // populate the temporary array with elements
 students.forEach((student) => {
   const studentElement = $(`<li data-id="${student.id}">${student.name}</li>`);
-  studentElement.click(() => {
+  studentElement.on('click', () => {
     console.log(`You clicked ${student.id}, id: ${student.name}`);
   });
   studentElements.push(studentElement);
