@@ -2,7 +2,7 @@
 - https://4iz268.github.io/zakonceni/aplikace/
 
 ## Návrh SP2
-- Návrh SP2 se odevzdává přes **https://forms.gle/KtRkEiL4iTgstph46** do konce 13. výukového týdne
+- Návrh SP2 se odevzdává přes **https://forms.gle/KtRkEiL4iTgstph46** do konce 12. výukového týdne
 <!-- - Návrh ukládejte i u sebe v PC pro případ, že se neodešle správně.-->
 - Návrh musí být schválený před zahájením prací s SP2, stav schválení najdete v sekci Issues.
 
@@ -18,7 +18,7 @@
 - Doporučeno méně pokročilým studentům
 
 ## Termín pro odevzdání pilotní verze SP2 na GitHub
-- 24.12.2023
+- konec 13. výukového týdne
 - tato verze by měla mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu
 - další verze se nahrávají přímo do stávajícího Pull Requestu
 
