@@ -1,6 +1,6 @@
 ## Automatická kontrola chyb při psaní HTML ve VS Code
 - nainstalujte si ve VS Code Plugin - [HTMLHint](https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint)
-- do kořenové složky (`4IZ268`) si vytvořte soubor `.htmlhintrc` a s následujícím obsahem:
+- v kořenové složce si vytvořte soubor `.htmlhintrc` a s následujícím obsahem:
 ```json
 {
   "tagname-lowercase": true,
