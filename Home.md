@@ -18,6 +18,11 @@ Materiály viz menu vpravo
 | 08.12.2023     | LAB12     |                |
 | 15.12.2023     | LAB13     |                |
 
+## Obecné info
+- [Syllabus](https://insis.vse.cz/auth/katalog/syllabus.pl?predmet=187283): U studentů se předpokládají základní znalosti programování, např. Java, Python, C++, atd.
+- Před prvním cvičením dostanete od vyučujícího průvodní e-mail s informacemi, jak se připravit na první hodinu. Pokud jste e-mail neobdrželi, požádejte vyučujícího, aby Vám jej dodatečně poslal.
+- Důležité je [získání přístupu](https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues/1) do tohoto GitHub repozitáře, protože bez toho nebudete moci odevzdat úkoly ani semestrální projekty.
+
 ## Organizační věci
 - Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky
 - Konzultační hodiny viz [InSIS](https://insis.vse.cz/auth/lide/clovek.pl?id=115569), v případě osobní schůzky napište e-mail předem.
