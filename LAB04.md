@@ -5,7 +5,7 @@
 - styly se přepisují u shodných vlastností - viz **Developer Tools**
 - `inline` > `internal` > `external` > `browser-default`
 - podle pořadí zápisu
-- podle specificity
+- podle specifičnost
 
 ## CSS flexbox layout
 - Tutoriál https://css-tricks.com/snippets/css/a-guide-to-flexbox/
