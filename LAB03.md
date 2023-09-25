@@ -87,9 +87,9 @@ selektor {
 - Přehled browser-default vlastností a jejich hodnot - https://www.w3schools.com/cssref/css_default_values.asp
 
 ## Práce s více stránkami
-- Vytvořte domovskou stránku `index.html` s záhlavím a zápatím a nastylujte je
-- Tuto stránku zkopírujte 2x a pojmenujte je `about.html` a `contact.html`
-- Všechny 3 stránky otevřete v prohlížeči pomocí Live Server
+- Vytvořte domovskou stránku `/` s záhlavím a zápatím a nastylujte je
+- Tuto stránku zkopírujte 2x a pojmenujte je `/about/` a `/contact/`
+- Pomocí Live Server otevřete všechny 3 stránky ve 3 oknech prohlížeče
 - Změňte styl CSS pro zápatí a záhlaví a sledujte změnu na všech stránkách
 - Nyní přidávejte obsah do jednotlivých stránek a nastylujte je zvlášť pomocí nových CSS pravidel
 
