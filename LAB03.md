@@ -103,7 +103,7 @@ selektor {
 ![image](https://user-images.githubusercontent.com/20724910/66583489-ba477880-eb83-11e9-93bf-fb84d7030dcd.png)
 
 ## CSS Box model
-![image](https://user-images.githubusercontent.com/20724910/66583708-1f02d300-eb84-11e9-923d-fc31667ab564.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/7c3b62d4-57fc-4352-bada-f9fa487d3bed)
 
 ## Zobrazení, pozicování
 ![image](https://user-images.githubusercontent.com/20724910/66612957-0a462f80-ebc4-11e9-9632-a985df5f5070.png)
