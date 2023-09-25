@@ -123,7 +123,7 @@ const level = 9999;            // statement 2
 ```js
 // camelCase!
 const isVisible = true;
-const isVisible = true;
+const isInvisible = true;
 ```
 
 ### Konvence psaní názvů proměnných
