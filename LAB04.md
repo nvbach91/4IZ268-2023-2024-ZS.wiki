@@ -7,12 +7,6 @@
 - podle pořadí zápisu
 - podle specificity
 
-## CSS vnitřní okraj, ohraničení a vnější okraj
-![image](https://user-images.githubusercontent.com/20724910/66583489-ba477880-eb83-11e9-93bf-fb84d7030dcd.png)
-
-## CSS Box model
-![image](https://user-images.githubusercontent.com/20724910/66583708-1f02d300-eb84-11e9-923d-fc31667ab564.png)
-
 ## CSS flexbox layout
 - Tutoriál https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
