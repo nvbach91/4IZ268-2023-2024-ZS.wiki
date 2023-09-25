@@ -1,13 +1,6 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Retrospekt
-- Formátování kódu - použijte automatický formátovač `Ctrl+Alt+F` + pluginy
-- Hondoty atributů psát vždy v angličtině, pojmenovat podle toho, co element obsahuje/je
-- Příliš velká specificita se nevyplatí - čím méně specifické tím lépe - ale ne za každou cenu, tj. ne dávat všecho do selektoru `*`
-- Seskupení hodnot v některých vlastnostech: `padding`, `margin`, `border`, ...
-
-
 ## CSS transition, transform, filter
 ![image](https://user-images.githubusercontent.com/20724910/67058638-f1a2c000-f155-11e9-9e18-f63b84c6a91b.png)
 
