@@ -1,13 +1,6 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## Práce s více stránkami
-- Vytvořte domovskou stránku `index.html` s záhlavím a zápatím a nastylujte je
-- Tuto stránku zkopírujte 2x a pojmenujte je `about.html` a `contact.html`
-- Všechny 3 stránky otevřete v prohlížeči pomocí Live Server
-- Změňte styl CSS pro zápatí a záhlaví a sledujte změnu na všech stránkách
-- Nyní přidávejte obsah do jednotlivých stránek a nastylujte je zvlášť pomocí nových CSS pravidel
-
 ## Kaskádovost a priorita CSS stylů
 - styly se přepisují u shodných vlastností - viz **Developer Tools**
 - `inline` > `internal` > `external` > `browser-default`
