@@ -129,12 +129,19 @@ selektor {
   - Stavy elementů: visited, hover, focus, ...
 
 ## Domácí úkol
-- používejte pouze **HTML5** a **externí CSS**, bez JS!
 - nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené, používejte `class` selektory a kombinujte je, kde to dává smysl.
-  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/task/index.html
+  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/homework/index.html
   - [náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/a4ed5d0d-5a5e-432a-812b-8646bc37bc6a)
-- nahrát úkol na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv03/
-- odkaz na tuto stránku napište do k tomu vyhrazehéno vlákna v Issues https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues
+- nastylujte následující HTML blog tak, aby výsledek vypadal co nejpodobněji náhledu řešení
+  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/blog/index.html
+  - [náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/61babdfa-ac8d-4bc3-ab04-824a9f059357)
 
 ### Termín odevzdání
 - 23:59:59 před dalším cvičením
+
+### Způsob odevzdání
+- používejte pouze **HTML** a **CSS** (přes `<link>`)
+- vypracované stránky nahrajte na server eso.vse.cz tak, aby byly dostupné jako
+  - https://eso.vse.cz/~xname/cv03/homework/
+  - https://eso.vse.cz/~xname/cv03/blog/
+- odkaz na tyto stránky poté napište do k tomu vyhrazehéno vlákna v Issues https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues
