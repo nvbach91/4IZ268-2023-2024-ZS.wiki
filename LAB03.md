@@ -133,7 +133,8 @@ selektor {
   - [náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/a4ed5d0d-5a5e-432a-812b-8646bc37bc6a)
 - nastylujte následující HTML blog tak, aby výsledek vypadal co nejpodobněji náhledu řešení
   - [HTML dokument](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/blog/index.html)
-  - [náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/61babdfa-ac8d-4bc3-ab04-824a9f059357)
+  - [náhled řešení 1](https://github.com/nvbach91/nvbach91/assets/20724910/61babdfa-ac8d-4bc3-ab04-824a9f059357)
+  - [náhled řešení 2](https://github.com/nvbach91/nvbach91/assets/20724910/a06d64eb-5124-4698-89d9-5104dae08891)
 
 ### Termín odevzdání
 - 23:59:59 před dalším cvičením
