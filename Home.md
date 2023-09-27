@@ -74,10 +74,10 @@ Materiály viz menu vpravo
 - Do této složky `public_html` (resp. `/home/httpd/html/users/xname/`) budete nahrávat své stránky přetahováním souborů nebo složek
 - Internetový odkaz na nahrané stránky bude odpovídat cestě k souborům, kde jste je nahrávali.
 - Např.
-  - `/home/httpd/html/users/xname/cv02/index.html` = http://eso.vse.cz/~xname/cv02/
-  - `/home/httpd/html/users/xname/cv03/index.html` = http://eso.vse.cz/~xname/cv03/
-  - `/home/httpd/html/users/xname/cv04/page/index.html` = http://eso.vse.cz/~xname/cv04/page/
-  - `/home/httpd/html/users/xname/cv05/programme/data/index.html` = http://eso.vse.cz/~xname/cv04/programme/data/
+  - `/home/httpd/html/users/xname/cv02/index.html` = https://eso.vse.cz/~xname/cv02/
+  - `/home/httpd/html/users/xname/cv03/index.html` = https://eso.vse.cz/~xname/cv03/
+  - `/home/httpd/html/users/xname/cv04/page/index.html` = https://eso.vse.cz/~xname/cv04/page/
+  - `/home/httpd/html/users/xname/cv05/programme/data/index.html` = https://eso.vse.cz/~xname/cv04/programme/data/
 
 ## Otázky a odpovědi na GitHub Issues
 - https://github.com/nvbach91/4IZ268-2018-2019-ZS/issues + closed
