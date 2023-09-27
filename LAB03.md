@@ -130,10 +130,10 @@ selektor {
 
 ## Domácí úkol
 - nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené, používejte `class` selektory a kombinujte je, kde to dává smysl.
-  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/homework/index.html
+  - [HTML dokument](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/homework/index.html)
   - [náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/a4ed5d0d-5a5e-432a-812b-8646bc37bc6a)
 - nastylujte následující HTML blog tak, aby výsledek vypadal co nejpodobněji náhledu řešení
-  - HTML dokument: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/blog/index.html
+  - [HTML dokument](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/blog/index.html)
   - [náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/61babdfa-ac8d-4bc3-ab04-824a9f059357)
 
 ### Termín odevzdání
