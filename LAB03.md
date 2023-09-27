@@ -2,9 +2,8 @@
 - https://4iz268.github.io/cviceni/
 
 ## CSS - kaskádové styly
-- jazyk pro definování vzhledu webové stránky, tj. jak se které elementy na jakém zařízení mají zobrazovat (nebo tisknout)
-- cílem CSS je efektivní design vzhledu stránky
-- možnost animace prvků
+- deklarativní jazyk pro definování vzhledu webové stránky, tj. jak se které elementy na jakém zařízení mají zobrazovat (nebo i tisknout)
+- cílem CSS je efektivní design vzhledu a vizuální struktury webových stránek
 
 ## CSS Syntaxe
 - v CSS souboru píšeme tzv. **pravidla**
