@@ -115,8 +115,7 @@ selektor {
 ![image](https://user-images.githubusercontent.com/20724910/66613359-81c88e80-ebc5-11e9-8e19-19a5398962db.png)
  
 ## Cvičení
-- Vyzkoušejte uvedené CSS vlastnosti na následujícím HTML dokumentu
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/pokemons/index.html
+- Vyzkoušejte uvedené CSS vlastnosti na [tomto HTML dokumentu](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv03x/pokemons/index.html)
   - Barva textu (color)
   - Typ a velikost písma (font-family, font-weight, font-style, font-size, ...)
   - Odřádkování (line-height)
