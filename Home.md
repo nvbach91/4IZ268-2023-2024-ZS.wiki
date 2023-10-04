@@ -67,13 +67,15 @@ Materiály viz menu vpravo
 
 ## Jak nahrát stránky na server eso.vse.cz
 - Po příhlášení uvidíte složku `public_html` - jedná se o symlink na složku `/home/httpd/html/users/xname/`
-- Pokud ji nevidíte, klikněte na ikonu "domeček", která Vás vrátí na Váš domovský adresář na serveru `/home/xname/`, tady byste měli najít složku `public_html`
+- Pokud ji nevidíte, klikněte na ikonu "domeček", která Vás vrátí na Váš domovský adresář na serveru `/home/xname/`, tady byste měli najít symlink `public_html`
 
 ![image](https://user-images.githubusercontent.com/20724910/193059355-ab4f3a22-9664-4aaa-80bb-f1ae67860603.png)
 
-- Do této složky `public_html` (resp. `/home/httpd/html/users/xname/`) budete nahrávat své stránky přetahováním souborů nebo složek
+- Do `public_html` (resp. složka `/home/httpd/html/users/xname/`) budete nahrávat své stránky přetahováním souborů nebo složek
 - Internetový odkaz na nahrané stránky bude odpovídat cestě k souborům, kde jste je nahrávali.
 - Např.
+  - `/home/httpd/html/users/xname/cv01/index.html` = https://eso.vse.cz/~xname/cv01/
+  - `/home/httpd/html/users/xname/cv01/blog/index.html` = https://eso.vse.cz/~xname/cv01/blog/
   - `/home/httpd/html/users/xname/cv02/index.html` = https://eso.vse.cz/~xname/cv02/
   - `/home/httpd/html/users/xname/cv03/index.html` = https://eso.vse.cz/~xname/cv03/
   - `/home/httpd/html/users/xname/cv04/page/index.html` = https://eso.vse.cz/~xname/cv04/page/
