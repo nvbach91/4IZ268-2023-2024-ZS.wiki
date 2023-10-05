@@ -6,7 +6,7 @@
 - značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
 - obsah stránky anotujeme pomocí HTML značek (HTML tagů), tím mu dáváme význam a vytváříme jeho strukturu.
 
-## Editor + Prohlížeč + Konzole
+## Editor + Prohlížeč
 - otevřete si editor a prohlížeč vedle sebe, abyste viděli náhled vaší stránky
 
 ## První HTML soubor
