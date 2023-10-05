@@ -4,6 +4,7 @@
 ## CSS - kaskádové styly
 - deklarativní jazyk pro definování vzhledu webové stránky, tj. jak se které elementy na jakém zařízení mají zobrazovat (nebo i tisknout)
 - cílem CSS je efektivní design vzhledu a vizuální struktury webových stránek
+- CSS efektivně umožňuje přepoužívání společných stylů a omezit tím opakování psaní kódu
 
 ## CSS Syntaxe
 - v CSS souboru píšeme tzv. **pravidla**
