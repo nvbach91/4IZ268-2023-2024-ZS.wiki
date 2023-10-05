@@ -1,7 +1,7 @@
 # Tvorba webových stránek
 - https://4iz268.github.io/cviceni/
 
-## CSS - kaskádové styly
+## CSS - Cascading Style Sheets - kaskádové styly
 - deklarativní jazyk pro definování vzhledu webové stránky, tj. jak se které elementy na jakém zařízení mají zobrazovat (nebo i tisknout)
 - cílem CSS je efektivní design vzhledu a vizuální struktury webových stránek
 - CSS efektivně umožňuje přepoužívání společných stylů a omezit tím opakování psaní kódu
