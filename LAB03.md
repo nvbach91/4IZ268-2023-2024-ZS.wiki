@@ -10,7 +10,6 @@
 - **Pravidlo** se skládá z
   - selektoru
   - deklarace stylů (název CSS vlastnosti a její hodnota)
-  - oddělovač mezi deklaracemi
 - syntaxe:
 ```css
 selektor { 
@@ -20,7 +19,9 @@ selektor {
 }
 ```
 - anatomie CSS pravidel
-![image](https://user-images.githubusercontent.com/20724910/66580346-8c136a00-eb7e-11e9-86b7-b4cb90568403.png)
+  - ![image](https://user-images.githubusercontent.com/20724910/66580346-8c136a00-eb7e-11e9-86b7-b4cb90568403.png)
+- selektorem vybíráme elementy, na které chceme aplikovat dané CSS vlastnosti (styly)
+- elementy vybíráme většinou podle CSS tříd, např. `.page`, `.card`, `.panel`, které přiřrazujeme HTML elementům
 
 ## Jak aplikovat CSS styly do HTML dokumentu
 ![image](https://user-images.githubusercontent.com/20724910/66579671-75b8de80-eb7d-11e9-8780-f4ef2e06a6d5.png)
