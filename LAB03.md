@@ -127,6 +127,7 @@ selektor {
   - Vnější okraje (margin, ...)
   - Pozicování (position: absolute, relative, fixed, ...)
   - Stavy elementů: visited, hover, focus, ...
+- [Náhled řešení](https://github.com/nvbach91/nvbach91/assets/20724910/9f4c4682-56b4-4f7c-bf33-65326053aa9b)
 
 ## Domácí úkol
 - nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené, používejte `class` selektory a kombinujte je, kde to dává smysl.
