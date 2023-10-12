@@ -57,13 +57,14 @@ main {
 - Náhled: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/company/index.png
 - Výchozí HTML: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/company/raw.html
 - Obrázky:
-  - https://linkedinbackground.com/download/Business-HQ.jpg
-  - https://www.raconteur.net/wp-content/uploads/2016/11/increase-productivity.jpg
-  - https://cdn3.iconfinder.com/data/icons/eightyshades/512/11_Search-512.png
-  - https://upload.wikimedia.org/wikipedia/commons/c/cf/Bitcoin.com_logo.png
-  - https://image.flaticon.com/icons/svg/54/54997.svg
-  - https://www.iconsdb.com/icons/preview/black/twitter-4-xxl.png
-  - https://iconsplace.com/wp-content/uploads/_icons/000000/256/png/instagram-icon-256.png
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/32ea7885-133d-44c2-a087-b27751c8850d
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/938ab874-1734-4666-b498-5b58043c0116
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/712e158e-bd74-424d-951d-c5975148fb19
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/af84b50c-e916-4650-a33e-0dd065f62f34
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/f50aa628-83a2-4f5d-b211-cd4a87fe5fff
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/45acd0a0-f19e-4191-a61d-444b90fd6a11
+  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/95ee3078-6256-4447-8378-d2b7998e3df7
+
 
 ## @media (media queries)
 - Určuje podmínku platnosti CSS pravidel - responzivní design
