@@ -144,10 +144,10 @@ main {
 
 ## Domácí úkol
 - Vytvořte následující layouty:
-  - [Grid layout](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/layouts/screenshots/grid.png?raw=true)
-  - [Page layout mobile](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/layouts/screenshots/page-layout-small.png?raw=true)
-  - [Page layout desktop](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/layouts/screenshots/page-layout.png?raw=true) (page-layout na nižším rozlišení)
-- Blog layout wide a narrow je jedna stránka, rozložení se mění podle změny velikosti okna.
+  - [Grid layout](https://github.com/nvbach91/nvbach91/assets/20724910/bfeca78a-ab56-49b2-9c7a-fd9d1a6e2ea8)
+  - [Page layout mobile](https://github.com/nvbach91/nvbach91/assets/20724910/73e0c4b1-dec7-4083-92ae-c01dfcfb667e)
+  - [Page layout desktop](https://github.com/nvbach91/nvbach91/assets/20724910/762be1be-8082-40b5-92c5-87169fcf19cf) (page-layout na nižším rozlišení)
+- Page layout desktop (wide screen) a mobile (narrow screen) je jedna stránka, rozložení se mění podle změny velikosti okna.
 - Můžete vycházet od výchozího HTML + CSS kódu, který je připravený k nastylování, najdete je zde:
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv04x/layouts
 
