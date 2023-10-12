@@ -54,16 +54,16 @@ main {
 
 ## Cvičení - Firemní stránka
 - Nastylujte následující úvodní stránku firmy
-- Náhled: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/company/index.png
+- Náhled: https://github.com/nvbach91/nvbach91/assets/20724910/9f6c79cb-244d-46a3-82e2-28e4077d8b5b
 - Výchozí HTML: https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv04x/company/raw.html
 - Obrázky:
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/32ea7885-133d-44c2-a087-b27751c8850d
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/938ab874-1734-4666-b498-5b58043c0116
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/712e158e-bd74-424d-951d-c5975148fb19
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/af84b50c-e916-4650-a33e-0dd065f62f34
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/f50aa628-83a2-4f5d-b211-cd4a87fe5fff
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/45acd0a0-f19e-4191-a61d-444b90fd6a11
-  - https://github.com/nvbach91/4IZ268-2023-2024-ZS/assets/20724910/95ee3078-6256-4447-8378-d2b7998e3df7
+  - https://github.com/nvbach91/nvbach91/assets/20724910/d0430f61-b06f-42ef-9f3e-a207d18be834
+  - https://github.com/nvbach91/nvbach91/assets/20724910/a8ad1146-4eb0-4bd4-8170-e1764783e892
+  - https://github.com/nvbach91/nvbach91/assets/20724910/3f68cddb-5283-4fbe-a2cc-f236464d9dc3
+  - https://github.com/nvbach91/nvbach91/assets/20724910/e7e240b4-382d-4b09-a62b-2ad43e03b518
+  - https://github.com/nvbach91/nvbach91/assets/20724910/b3618703-e074-4e15-b6e7-6d6a8445aa1f
+  - https://github.com/nvbach91/nvbach91/assets/20724910/c1a822e8-b0fd-4129-8018-4a2a00e7c2ad
+  - https://github.com/nvbach91/nvbach91/assets/20724910/db53f664-a901-4d81-bcae-45a26dc6e6e9
 
 
 ## @media (media queries)
