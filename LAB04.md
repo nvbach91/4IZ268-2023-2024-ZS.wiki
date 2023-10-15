@@ -148,7 +148,7 @@ main {
   - [Page layout mobile](https://github.com/nvbach91/nvbach91/assets/20724910/73e0c4b1-dec7-4083-92ae-c01dfcfb667e)
   - [Page layout desktop](https://github.com/nvbach91/nvbach91/assets/20724910/762be1be-8082-40b5-92c5-87169fcf19cf) (page-layout na nižším rozlišení)
 - Page layout desktop (wide screen) a mobile (narrow screen) je jedna stránka, rozložení se mění podle změny velikosti okna.
-- Můžete vycházet od výchozího HTML + CSS kódu, který je připravený k nastylování, najdete je zde:
+- Můžete vycházet z výchozího HTML + CSS kódu, který je připravený k nastylování, najdete je zde:
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv04x/layouts
 
 ### Termín odevzdání
