@@ -129,9 +129,9 @@ body {
 ## Domácí úkol
 - Vytvořte následující stránku s uvedeným layoutem pomocí `flexbox`
   - [Výchozí HTML](https://github.com/nvbach91/4IZ268-2023-2024-ZS/blob/main/www/nguv03/cv05x/layouts/task-dashboard.html)
-  - [Náhled řešení 1](https://github.com/nvbach91/nvbach91/assets/20724910/937fc825-4c95-4141-adcc-d660f2622892)
-  - [Náhled řešení 2](https://github.com/nvbach91/nvbach91/assets/20724910/e9731c9b-cc7e-4d6a-9316-9332ce3770c8)
-  - [Náhled layoutu v praxi](https://github.com/nvbach91/nvbach91/assets/20724910/3d273d54-28af-4fa8-92fa-f135ec13c299)
+  - [Náhled řešení 1 (layout)](https://github.com/nvbach91/nvbach91/assets/20724910/937fc825-4c95-4141-adcc-d660f2622892)
+  - [Náhled řešení 2 (finální stránka s obsahem)](https://github.com/nvbach91/nvbach91/assets/20724910/e9731c9b-cc7e-4d6a-9316-9332ce3770c8)
+  - [Náhled podobného layoutu v praxi](https://github.com/nvbach91/nvbach91/assets/20724910/3d273d54-28af-4fa8-92fa-f135ec13c299)
   - Do jednotlivých boxů doplňte libovolný obsah, např. spinner, obrázek, embedded video, nadpis, text, ...
   - Barvy pozadí jednotlivých boxů lze libovolně měnit nebo odstranit.
   - Používejte meta tagy.
@@ -145,8 +145,7 @@ body {
 
 ### Způsob odevzdání
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkaz (doplnit xname) + napište odkaz do určeného vlákna v Issues:
-  - https://eso.vse.cz/~xname/cv05/homework-part-1/
-  - https://eso.vse.cz/~xname/cv05/homework-part-2/
+  - https://eso.vse.cz/~xname/cv05/homework/
 
 ## POZOR - pokyny pro odevzdání SP1 
 - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP1
