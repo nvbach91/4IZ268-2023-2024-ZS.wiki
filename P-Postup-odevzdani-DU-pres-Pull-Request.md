@@ -1,4 +1,5 @@
 # Postup pro odevzdání domácích úkolů pomocí Pull Requestu na GitHubu
+- DůLEŽITÉ: abyste mohli odevzdat úkoly, potřebujete přístupové právo do repozitáře (viz Issues GitHub usernames)
 - V návodu se vyskytují placeholdery:
   - `<USERNAME>` nahraďte svým GitHub `username`
   - `<XNAME>` nahraďte svým školním `xname`
