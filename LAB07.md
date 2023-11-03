@@ -60,6 +60,7 @@ document.querySelector()
 document.querySelectorAll()
 element.innerHTML
 element.innerText
+element.textContent
 element.classList // .add(), .remove(), .contains(), .toggle()
 element.style
 ```
