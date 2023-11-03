@@ -95,6 +95,7 @@ element.addEventListener('submit',    () => {});
   - Remove individual items
   - Remove all items
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv07x/pokedex
+  - https://fcp.vse.cz/4IZ268/2018-2019-ZS/www/nguv03/pokemons/
 
 ## Domácí úkol
 - Zadání: https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv07x/homework
