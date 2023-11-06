@@ -1,11 +1,11 @@
 # Postup pro odevzdání domácích úkolů pomocí Pull Requestu na GitHubu
-- DůLEŽITÉ: abyste mohli odevzdat úkoly, potřebujete přístupové právo do repozitáře (viz Issues GitHub usernames, pokud jste se tam přihlásili, tak invite v mailu jste měli dostat miminálně už 2x)
+- ***DůLEŽITÉ: abyste mohli odevzdat úkoly, potřebujete přístupové právo do repozitáře (viz Issues GitHub usernames, pokud jste se tam přihlásili, tak invite v mailu jste měli dostat miminálně už 2x)***
 - V návodu se vyskytují placeholdery:
   - `<USERNAME>` nahraďte svým GitHub `username`
   - `<XNAME>` nahraďte svým školním `xname`
 
 ## Postup
-- Vytvořte si strukturu složek `./www/<XNAME>/hw08` někam na svou plochu, zdrojové soubory umístěte do složky `hw08` (`hwXX`, kde `XX` je číslo úkolu, tj. `hw09`, `hw10`, atd.)
+- Vytvořte si strukturu složek `./www/<XNAME>/hw08` někam na svou plochu v PC, zdrojové soubory umístěte do složky `hw08` (`hwXX`, kde `XX` je číslo úkolu, tj. `hw09`, `hw10`, atd.)
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/main
 - Klikněte na `Add file > Upload files`
 
