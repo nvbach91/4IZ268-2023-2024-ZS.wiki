@@ -5,7 +5,7 @@
   - `<XNAME>` nahraďte svým školním `xname`
 
 ## Postup
-- Vytvořte si strukturu složek `./www/<XNAME>/hw08` někam na svou plochu v PC, zdrojové soubory umístěte do složky `hw08` (`hwXX`, kde `XX` je číslo úkolu, tj. `hw09`, `hw10`, atd.)
+- Vytvořte si strukturu složek `./www/<XNAME>/hw08` někam na svou plochu v PC, zdrojové soubory úkoly umístěte do složky `hw08` (`hwXX`, kde `XX` je číslo úkolu, tj. `hw09`, `hw10`, atd.)
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/main
 - Klikněte na `Add file > Upload files`
 
