@@ -49,7 +49,10 @@
   - při generování Pokémona se načítají jeho informace z externího serveru (a potom se zobrazí) - AJAX
   - DEMO: https://fcp.vse.cz/4IZ268/2018-2019-ZS/www/nguv03/pokemons/
 
-## fetch API v JavaScriptu
+## fetch API v JavaScriptu (AJAX)
+- komunikace mezi klientem (prohlížeč) a serverem probíhá přes HTTP protokol (většinou RESP API)
+- prohlížeč JavaScriptem zakládá a posílá požadavky na server a server vrací odpověď zpátky do prohlížeče
+- v rámci serverové odpovědi najdeme potřebná data pro další zpracování
 ```js
 fetch('https://pokeapi.co/api/v2/pokemon/pikachu').then((resp) => {
     return resp.json();
