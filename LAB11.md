@@ -155,7 +155,7 @@ JSON.stringify(); // create string from JSON
 ```
 - try/catch pro JSON.parse()
 ```js
-const jsonString = '{{"name":"Jack","address":"Washington DC"}';
+const jsonString = '{"name":"Jack","address":"Washington DC"}';
 try {
   const personObject = JSON.parse(jsonString);
 } catch (e) {
