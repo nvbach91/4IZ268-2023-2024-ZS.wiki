@@ -49,6 +49,14 @@
   - při generování Pokémona se načítají jeho informace z externího serveru (a potom se zobrazí) - AJAX
   - DEMO: https://fcp.vse.cz/4IZ268/2018-2019-ZS/www/nguv03/pokemons/
 
+## fetch API v JavaScriptu
+```js
+fetch('https://pokeapi.co/api/v2/pokemon/pikachu').then((resp) => {
+    return resp.json();
+}).then((data) => {
+    console.log(data); // tady jsou data
+});
+```
 
 ## Domácí úkol
 - Znalosti a dovednosti z předchozích domácích úkolů a z účasti na cvičeních jsou nezbytné ke zvládnutí tohoto úkolu. Takže doporučuji, pokud jste neudělali ty staré úkoly, abyste je vyřešili ještě předtím, než se vrhnete do tohoto úkolu. Na druhou stranu si ale myslím, že tento úkol není až tak časově náročné, jednalo by se o 40-60 řádků kódu. Pokud jste dávali pozor na cvičení, neměli byste mít příliš velký problém.
