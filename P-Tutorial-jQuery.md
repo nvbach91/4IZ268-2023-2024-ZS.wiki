@@ -139,13 +139,12 @@ element.toggle();
 const button = $('#my-button');
 button.click();                // trigger a click
 button.on('click', (e) => {}); // bind a click event
-button.click((e) => {});       // bind a click event
 button.off('click');           // unbind a click event
 
-$('#my-form').submit((e) => { e.preventDefault(); });
-$('#my-input').focus((e) => { e.stopPropagation(); });
-$('#my-checkbox').change((e) => { ... });
-$('#my-textarea').blur((e) => { ... });
+$('#my-form').on('submit', (e) => { e.preventDefault(); });
+$('#my-input').on('focus', (e) => { e.stopPropagation(); });
+$('#my-checkbox').on('change', (e) => { ... });
+$('#my-textarea').on('blur', (e) => { ... });
 ```
 
 ## Best practices
@@ -185,7 +184,7 @@ students.forEach((student) => {
 studentList.empty();
 studentList.append(studentElements);
 ```
-- EVENT DELEGATION
+- EVENT DELEGATION - delegace eventu na vnitřní elementy
 ```js
 const list = $('#list');
 list.on('mouseenter', 'li', function () {
@@ -206,7 +205,7 @@ const createStudent = (studentData) => {
 };
 const studentForm = $('#student-form');
 // create a new student in the API via a POST request and show the new student
-studentForm.submit((e) => {
+studentForm.on('submit', (e) => {
   e.preventDefault();
   // retrieve all form data, e.g.: { name: 'Dave' }
   const studentData = studentForm.serialize();
