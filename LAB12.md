@@ -66,7 +66,7 @@
 
 ## Domácí úkol za 2 body
 - zadání: https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv12x/homework
-- termín odevzdání příští Čt 23:59:59
+- termín odevzdání do Nového roku (31.12.)
 - vypracovaný úkol nahrajte na server eso.vse.cz, aby byl dostupný přes odkaz https://eso.vse.cz/~xname/cv12/homework, tento odkaz napište do Pull Requestu
 - kód odevzdejte přes Pull Request - [návod](https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Postup-odevzdani-DU-pres-Pull-Request)
 
