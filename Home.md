@@ -41,7 +41,7 @@ Materiály viz menu vpravo
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP1
 - Projekt 2 - HTML + CSS + JS - Aplikace
   - https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Pokyny-SP2
-- Body budou doplněny do InSISu až nakonci semestru, průběžně lze body spatřit v rámci docházky https://dev.itake.cz/link/
+- Body budou doplněny do InSISu až nakonci semestru - průběžně lze body spatřit v rámci docházky https://dev.itake.cz/link/
 
 ## Nástroje pro vývoj
 - Webové prohlížeče
