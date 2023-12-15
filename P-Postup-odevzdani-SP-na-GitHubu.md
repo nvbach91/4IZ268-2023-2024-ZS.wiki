@@ -38,7 +38,7 @@
 - Sledujte průběh opravy a případně zareagujte na podněty vyučujícího
 
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
-- Další změny ve Vašem projektu je potřeba odevzdat stejným způsobem, ale už si nebudete vytvářet nové branche (na začátku), a budete nahrávat nové verze práce přímo do Vámi vytvořené branche. 
+- Další změny ve Vašem projektu je potřeba odevzdat stejným způsobem, ale už si nebudete vytvářet nové branch (na začátku), a budete nahrávat nové verze práce přímo do Vámi již vytvořené branch. 
 - **Postup**: Na domovské stránce repozitáře si vyberete svoou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
 - Ověřte si, že všechy potřebné soubory se nahrály ve struktuře `./www/XNAME/sp2/file1.html`, 
 
