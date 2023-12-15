@@ -15,7 +15,7 @@
 ## Termín pro odevzdání pilotní verze SP2 na GitHub
 - konec 13. výukového týdne
 - tato verze by měla mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu
-- další verze se nahrávají přímo do stávajícího Pull Requestu
+- další verze se nahrávají přímo do stávajícího Pull Requestu podle návodu výše
 
 ## Termín pro odevzdání finální verze SP2 na GitHub
 - po odevzdání pilotní verze mají studenti čas k doladění projektu až do 24h před začátkem termínu obhajoby, tj. hotový projekt musíte odevzdat alespoň 1 den před zahájením obhajoby.
