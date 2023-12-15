@@ -26,29 +26,30 @@
 ![image](https://user-images.githubusercontent.com/20724910/107120272-f9c3c900-688c-11eb-8081-668e7680206e.png)
 
 - Klikněte na `Propose changes`
-- Na další stránce si prohlídněte nahrané soubory - u
+- Na další stránce si prohlídněte nahrané soubory a ujistěte si, že všechny potřebné soubory se nahrály
 - V pravém panelu přidejte do `Reviewers` vyučujícího (nvbach91)
 - Dále klikněte na `Create pull request`
-- Zkontrolujte svůj Pull Request XNAME-sp2
-- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. 
-- Veškeré komunikace týkající se SP mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné emaily nepište.
+- Zkontrolujte ještě jednou svůj Pull Request `XNAME-sp2`
+- Poté bude vaše aktuální verze SP2 řádně odevzdána
+- Veškeré offline komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné emaily nepište
 
 ## Průběh opravy 
-- Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu
+- Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu, až bude práce v pokročilejším stavu
 - Sledujte průběh opravy a případně zareagujte na podněty vyučujícího
 
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
-- Další změny ve Vašem projektu je potřeba odevzdat stejným způsobem, ale už si nebudete vytvářet nové branch (na začátku), a budete nahrávat nové verze práce přímo do Vámi již vytvořené branch. 
-- **Postup**: Na domovské stránce repozitáře si vyberete svoou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
-- Ověřte si, že všechy potřebné soubory se nahrály ve struktuře `./www/XNAME/sp2/file1.html`, 
+- Další změny ve Vašem projektu je potřeba odevzdat podobným způsobem, ale už si nebudete vytvářet novou branch jako na začátku, ale budete nahrávat nové verze práce přímo do Vámi již vytvořené branch. 
+- **Postup**: Na domovské stránce repozitáře si vyberete svou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
+- Ověřte si, že všechy potřebné soubory se nahrály ve struktuře `./www/XNAME/sp2/**/*.*`, tj. opět všechny soubory projektu se musí nacházet v rámci složky `./www/XNAME/sp2/sp2/` anebo v jejích podsložkách.
 
 ![image](https://user-images.githubusercontent.com/20724910/101986758-32ca2d80-3c90-11eb-8bde-b175b51ee49f.png)
 
 ![image](https://user-images.githubusercontent.com/20724910/101986796-7755c900-3c90-11eb-8bc2-09c1c7a2c673.png)
 
 ## Výmaz existujících souborů v branchi
+V případě, že potřebujete smazat nějaký soubor v Pull Requestu, postupujte následovně:
 1. vyberte svou branch
-1. otevřete soubor nebo složku, které chcete odstranit
+1. otevřete soubor nebo složku, který chcete odstranit
 1. klikněte na ikonu koše
 1. vyplňte důvod mazání
 1. vyberte možnost `commit directly to the student-xname branch`
