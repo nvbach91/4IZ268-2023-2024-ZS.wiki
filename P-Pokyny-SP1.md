@@ -5,7 +5,7 @@
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním
   - **Odevzdání**: Odkazy ke všem souborům HTML a CSS vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues)
-  - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti
+  - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti týkající se hodnocení
   - Hlavní požadavky viz http://4iz268.github.io/zakonceni/stranky/
   - Kritéria hodnocení viz tabulka:
 
