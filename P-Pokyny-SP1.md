@@ -1,7 +1,7 @@
 ## Pokyny k SP1
   - Formulář pro návrh SP1 **https://forms.gle/NQFpqLyykCDkdfEd9** - deadline = konec 6. výukového týdne
   - Deadline pro odevzdání hotové semestrálky: konec 11. výukového týdne
-  - Opravy do zkouškového období
+  - Opravy do zkouškového období (do obhajoby)
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním
   - **Odevzdání**: Odkazy ke všem souborům HTML a CSS vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues)
