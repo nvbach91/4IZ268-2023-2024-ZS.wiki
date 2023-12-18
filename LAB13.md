@@ -110,8 +110,11 @@ location.assign()
 location.reload()
 location.replace()
 ```
+
+<!--
 #### Appcache - ukládání zdrojů do prohlížeče pro offline práci
 - příklad https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/master/www/nguv03/cv13x/appcache
+-->
 
 #### Serviceworker
 - místo Appcache se nyní používá Serviceworker https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
@@ -142,14 +145,15 @@ $('#load-button').click(() => {
 });
 ```
 #### Geolokace
+- https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/main/www/nguv03/cv13x/geolocation
 ```html
 <script src="http://code.jquerygeo.com/jquery.geo-1.0.0-b3.min.js"></script>
 ```
 ```js
 if ('geolocation' in navigator) {
   navigator.geolocation.getCurrentPosition(function(position) {
-    var latitude = position.coords.latitude;
-    var longitude = position.coords.longitude;
+    const latitude = position.coords.latitude;
+    const longitude = position.coords.longitude;
     $("#map").geomap({
       center: [ longitude, latitude ],
       zoom: 15
@@ -163,7 +167,7 @@ if ('geolocation' in navigator) {
 - https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage 
   - Data (string only) stored in the localStorage will survive a window reopen.
 - Usually used to store user settings and also simple offline data on one site (5MB)
-
+- Sample application with `localStorage`: https://github.com/nvbach91/4IZ268-2023-2024-ZS/tree/main/www/nguv03/cv13x/localStorage
 ```js
 localStorage.setItem('myCat', 'Tom');
 localStorage.getItem('myCat') === 'Tom';
@@ -171,9 +175,11 @@ localStorage.removeItem('myCat');
 localStorage.clear();
 
 // localStorage only supports string data
+// save arrays or objects as JSON string to localStorage
+// parse JSON string back to array or object when needed
 const cats = ['Tom', 'Infinnity', 'Puss', 'Kitty'];
 localStorage.setItem('cats', JSON.stringify(cats));
-localStorage.getItem('cats'); // -> "['Tom', 'Infinnity', 'Puss', 'Kitty']"
+localStorage.getItem('cats'); // -> '["Tom", "Infinnity", "Puss", "Kitty"]'
 const storedCats = JSON.parse(localStorage.getItem('cats'));
 ```
 
@@ -182,7 +188,7 @@ const storedCats = JSON.parse(localStorage.getItem('cats'));
 - neukládáme všechna data ale pouze klíčové informace jako identifikátor, popř. název, a další vlastní data, související data stahujeme znovu z API podle uložených informací
 - Příklad: nechť máme nějaké knižní záznamy a chceme je všechny uložit do localStorage
 ```js
-const books = [
+const booksData = [
   {
     "id": "0",
     "title": "Harry Potter and the Philosopher's stone"
@@ -193,7 +199,7 @@ const books = [
   }
   ...
 ];
-localStorage.setItem('bookIds', JSON.stringify(books.map((book) => book.id)));
+localStorage.setItem('bookIds', JSON.stringify(booksData.map((book) => book.id)));
 localStorage.getItem('bookIds'); // ["1", "2"]
 ```
 - pokud budeme chtít mazat jednotlivé záznamy, tak je ukládáme nejlépe do objektu (ale ztratíme tím pořadí záznamů)
@@ -210,6 +216,24 @@ console.log(books); // { "2": "Harry Potter and the Chamber of Secrets" }
 localStorage.setItem('books', JSON.stringify(books));
 
 delete books["2"];
-console.log(books); // { }
+console.log(books); // {}
 localStorage.setItem('books', JSON.stringify(books));
+```
+
+- pokud budeme chtít mazat jednotlivé záznamy a chceme zachovat pořadí záznamů, můžeme použít metodu `.filter` nad polem
+```js
+const booksData = [
+  {
+    "id": "0",
+    "title": "Harry Potter and the Philosopher's stone"
+  },
+  {
+    "id": "1",
+    "title": "Harry Potter and the Chamber of Secrets"
+  }
+];
+console.log(booksData ); // [ { "id": "0" }, { "id": "1" } ];
+const bookIdToRemove = '1';
+const remainingBooksData = booksData.filter((book) => book.id !== bookIdToRemove);
+console.log(remainingBooksData); // [ { "id": "0" } ];
 ```
