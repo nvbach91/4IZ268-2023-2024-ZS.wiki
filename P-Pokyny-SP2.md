@@ -7,7 +7,7 @@
 - Návrh musí být schválený před zahájením prací s SP2, stav schválení najdete v sekci Issues.
 
 ## Způsob odevzdání
-- SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Právo na zápis do repozitáře byste měli mít už od začátku semestru po přijetí pozvánky do repozitáře. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues)**.
+- SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Právo na zápis do repozitáře byste měli mít už od začátku semestru po přijetí pozvánky do repozitáře. V případě nejasností neváhejte se zeptat vyučujícího **[zde](https://github.com/nvbach91/4IZ268-2023-2024-ZS/issues)**.
 
 ## Postup pro odevzdání pomocí drag'n'drop na GitHubu
 - **https://github.com/nvbach91/4IZ268-2023-2024-ZS/wiki/P-Postup-odevzdani-SP-na-GitHubu**
