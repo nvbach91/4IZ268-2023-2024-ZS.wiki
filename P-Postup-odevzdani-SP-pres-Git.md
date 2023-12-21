@@ -36,6 +36,7 @@
 
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
 - Pro další změny a nahrávání dalších verzí projektu je potřeba znova provést příkazy:
-  - `git add -A`,
-  - `git commit -m "more changes"`,
-  - `git push` 
+  - `git checkout <XNAME>-sp2` - přepínání se na branch `<XNAME>-sp2`, pokud nemáte aktivní branch `<XNAME>-sp2` v lokální repo
+  - `git add -A` - přidávat všechny změny
+  - `git commit -m "more changes"` - potvrdit změny
+  - `git push`  - poslat potvrzené změny
