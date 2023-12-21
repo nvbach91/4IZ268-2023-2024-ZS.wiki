@@ -46,7 +46,7 @@
 
 ## Výmaz existujících souborů v branchi
 V případě, že potřebujete smazat nějaký soubor v Pull Requestu, postupujte následovně:
-1. vyberte svoji branch,
+1. na domovské stránce repozitáře vyberte svoji branch `XNAME-sp2`,
 1. otevřete soubor nebo složku, který chcete odstranit,
 1. klikněte na ikonu koše,
 1. vyplňte důvod mazání,
