@@ -26,7 +26,7 @@
   - do komentáře vložte odkaz na běžící aplikaci na internetu (eso server)
   - případně si prohlížejte změny oproti předchozí odevzdané verzi
 
-![image](https://github.com/nvbach91/nvbach91/assets/20724910/2d14b6dd-af85-4ca6-a121-eafa5704dbc3)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/e1013bc0-3973-4bbb-a1a0-8cd0c7c76083)
 
 - Poté bude aktuální verze práce řádně odevzdána. Veškeré komunikace týkající se SP mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull requestu.
 
