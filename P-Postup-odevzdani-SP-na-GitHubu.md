@@ -6,7 +6,7 @@
   - složku `sp2` budete nahrávat na server `eso.vse.cz`, tak aby Vaše práce byla dostupná jako http://eso.vse.cz/~xname/sp2, 
   - složku `www` budete nahrávat do Pull Requestu
   - v projektu nesmí být nevektorové okrázky - používejte odkazy na externí obrázky nebo z API
-  - v projektu nepoužívejte stažené knihovny, ale knihovny přes odkaz z CDN, např. z https://cdnjs.com
+  - v projektu nepoužívejte stažené knihovny, ale knihovny přes odkaz z CDN, např. z https://cdnjs.com nebo https://www.jsdelivr.com/
   - pokud budete používat frameworky jako React, Vue nebo Angular, tak odevzdáte pouze zdrojové kódy, ne build
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2023-2024-ZS
 - Klikněte na `Add files`, `Upload files`
